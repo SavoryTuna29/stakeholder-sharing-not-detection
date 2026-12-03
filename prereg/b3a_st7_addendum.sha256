@@ -1,0 +1,6 @@
+510d56ff30eba516c015d0fd9ae8628fc4c8bbf0c262e7cf466630ff317fdfd2  designs/b3a_st7_addendum.md
+9cfc3d8daa842f6d73252f84d55900e91a3eddb0b8d3a6886d78f880bb80db3e  b3a_score.py
+10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a  readout_guard.py
+a3cc59968318e70c7e4a4ec6e08953e92b63ebfb08967171d718a8cd541df87c  e3c_sim.py
+7571b05c4a7bb12a09419f5bf823f98e5d1448d41beb9b90393177fa4d8cc1ff  runs/b3a_queue.json
+# code commit 6180b45; frozen by the commit that adds this file, before any b3a run (date at hashing: 21:19:57)

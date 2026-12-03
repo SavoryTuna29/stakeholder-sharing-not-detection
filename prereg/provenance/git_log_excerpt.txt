@@ -1,0 +1,16 @@
+95dd0d2 2026-12-02 23:00:04 -0600 Batch 9 msi replicate queued (exploratory)
+2dc4edb 2026-12-02 21:39:38 -0600 Batch 9 FROZEN: hashed before any run
+51aa90f 2026-12-02 21:35:36 -0600 Batch 8: stakeholder-feedback readout (e3d_sim, exploratory manipulation check for paper 7)
+a4d8cda 2026-12-02 21:34:32 -0600 Pool knows e4h_sim; batch 7 msi replicate queued after batch 4
+9f8d8c0 2026-12-02 21:31:21 -0600 Batch 4 msi cross-class replicate (exploratory): note and queue
+edb56c0 2026-12-02 21:19:58 -0600 Addendum A (ST-7) FROZEN: hashed before any run
+02b5209 2026-12-02 21:05:37 -0600 Batch 7 FROZEN: hashed before any run
+c7b042f 2026-12-02 19:15:02 -0600 Batch 4 prereg frozen: gossip in the stakeholder village (designs/b4_gossip.md + sha256)
+176567b 2026-12-02 19:15:01 -0600 Batch 4 code: e4g_sim (gossip mode switch + rep readouts), tests 7/7, scorer
+53bd07c 2026-12-02 18:31:57 -0600 PIT CPU runner (3-job cap under games, pit_reserve); b3x replicate moved to PIT
+1a8be7d 2026-12-02 17:04:18 -0600 Batch 3 AMD replicate note (exploratory)
+68f8893 2026-12-02 16:34:45 -0600 Batch 3 FROZEN: hashed before any _b3s run
+24803ea 2026-12-02 16:33:48 -0600 Batch 3 (stakeholder) queue + scorer; pool knows e3c_sim; paper 6 analysis script
+ddd80a8 2026-12-02 15:22:31 -0600 Batch 2 FROZEN: prereg, scorer and code hashed before any scored run
+26725ee 2026-12-02 15:22:30 -0600 Batch 2 prereg; E1b pinned to nucbox (BLAS kernels differ across AMD hosts); calibration results
+4d66561 2026-12-02 15:15:35 -0600 E3b: exogenous pair turnover (BREAK_P); calibration plan declared; E1b logs rule bits sent

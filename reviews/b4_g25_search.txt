@@ -1,0 +1,60 @@
+
+=== [keyword] gossip reputation evolution of cooperation partner choice
+  2610.22674 | 2026-10-15 |   3 | Gossip Agents: Reputation through Opinion Dynamics over Evolving Networks
+  2608.20016 | 2026-08-20 |   3 | Emergence of cooperation: A reputation-modulated reinforcement learning
+  10.64898/2026.08.27.747476 | 2026-08-29 |   0 | The evolution of family reputation extends indirect reciprocity
+  2610.01222 | 2026-10-01 |   1 | Reputation, Strategy, and Emotion Effects on Generative AI Cooperation: A Comparison Across Reasoning and Non-Reasoning Models
+  2608.04507 | 2026-08-05 |   0 | Emergence of Reputation-Based Cooperation in LLM Agents
+  2610.35162 | 2026-10-26 |   6 | Multiplex relational event models of self-reported and perceived gossip
+  2608.01197 | 2026-08-02 |   1 | Reputation-driven Cooperation in Lattice-based Decentralized Federated Learning through Evolutionary Game Theory
+  2604.08103 | 2026-04-09 |   1 | Reinforcement learning with reputation-based adaptive exploration promotes the evolution of cooperation
+  10.64898/2026.10.22.758806 | 2026-10-25 |   0 | Genetic Dissection of Pea Nodulated Root Architecture and Early Rhizobial Partner Choice Across a Diverse 335-Line Panel
+  2505.05029 | 2025-05-08 |  19 | Reputation as a Solution to Cooperation Collapse in LLM-based MASs
+
+=== [keyword] indirect reciprocity noisy gossip private assessment
+  2610.25975 | 2026-10-19 |   0 | Pairwise assessment correlations predict cooperation of the Leading Eight under private assessment
+  2602.07777 | 2026-02-08 |   9 | Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested LLM Agents
+  2610.22674 | 2026-10-15 |   3 | Gossip Agents: Reputation through Opinion Dynamics over Evolving Networks (dup)
+  10.64898/2026.08.27.747476 | 2026-08-29 |   0 | The evolution of family reputation extends indirect reciprocity (dup)
+  2609.14778 | 2026-09-13 |   1 | Privacy Preserving Gossip Learning
+  2611.23053 | 2026-11-17 |   0 | SPICE: Sparse Parameter Gossip for LLM Pretraining
+  2611.26515 | 2026-11-19 |   0 | Simple Private Noisy SGD is Minimax-Optimal under Population Strong Convexity
+  2604.25175 | 2026-04-28 |   1 | Indirect reciprocity beyond pairwise interactions
+  2610.35162 | 2026-10-26 |   6 | Multiplex relational event models of self-reported and perceived gossip (dup)
+  2605.08323 | 2026-05-08 |   4 | The Reciprocity Gradient
+
+=== [keyword] evolution of cheater detection reputation agent-based
+  2609.39297 | 2026-09-30 |   4 | MiniRep: Robust Reputation-Based Aggregation for Multi-Agent Debate
+  2611.31009 | 2026-11-23 |   0 | Origins of City Reputation: Measuring Trust and Bias in Online Reviews Using Agentic AI and NLP
+  2609.05529 | 2026-09-01 |   0 | DART: A DAG-Based Reputation and Incentive Framework via Blockchain-Enabled Governance for Trustworthy LLM Multi-Agent Collaboration
+  2609.02992 | 2026-09-02 |   0 | Tempting the Agent: The Economics of Reputation without Persistent Identity in AI Agent Markets
+  10.64898/2026.08.27.747476 | 2026-08-29 |   0 | The evolution of family reputation extends indirect reciprocity (dup)
+  2610.22674 | 2026-10-15 |   3 | Gossip Agents: Reputation through Opinion Dynamics over Evolving Networks (dup)
+  2610.11008 | 2026-10-07 |   2 | Why LLM Agents Favor Their Group: Stakes, Observed Norms, and Reputation
+  2609.19502 | 2026-09-16 |   1 | Reputation as Community Memory for the Agentic Web
+  2608.08574 | 2026-08-09 |   4 | Robust Reputation-Driven Crowdsourced Federated Learning
+  2606.04359 | 2026-06-03 |   1 | Learning to cooperate with emergent reputation via multi-agent reinforcement learning
+
+=== [keyword] partner choice reputation interdependence stakeholder cooperation
+  2608.20016 | 2026-08-20 |   3 | Emergence of cooperation: A reputation-modulated reinforcement learning (dup)
+  2610.22674 | 2026-10-15 |   3 | Gossip Agents: Reputation through Opinion Dynamics over Evolving Networks (dup)
+  2610.01222 | 2026-10-01 |   1 | Reputation, Strategy, and Emotion Effects on Generative AI Cooperation: A Comparison Across Reasoning and Non-Reasoning Models (dup)
+  10.64898/2026.08.27.747476 | 2026-08-29 |   0 | The evolution of family reputation extends indirect reciprocity (dup)
+  2608.04507 | 2026-08-05 |   0 | Emergence of Reputation-Based Cooperation in LLM Agents (dup)
+  10.64898/2026.10.22.758806 | 2026-10-25 |   0 | Genetic Dissection of Pea Nodulated Root Architecture and Early Rhizobial Partner Choice Across a Diverse 335-Line Panel (dup)
+  2607.comparative-minds-cooperation-social-intelligence | 2026-07-10 |   7 | Comparative Minds: Cooperation, Social Intelligence, and Physical Reasoning
+  2604.08103 | 2026-04-09 |   1 | Reinforcement learning with reputation-based adaptive exploration promotes the evolution of cooperation (dup)
+  2608.01197 | 2026-08-02 |   1 | Reputation-driven Cooperation in Lattice-based Decentralized Federated Learning through Evolutionary Game Theory (dup)
+  10.64898/2026.09.07.749944 | 2026-09-14 |   0 | Cooperation recruits corticolimbic projections and induces synaptic change in rats
+
+=== [keyword] neuroevolution agents reputation trust game
+  2610.31971 | 2026-10-22 |   5 | Knowing Whom to Trust is not Enough: The Trust--Agreement Gap in Repeated Multi-Party LLM Negotiation
+  2611.31009 | 2026-11-23 |   0 | Origins of City Reputation: Measuring Trust and Bias in Online Reviews Using Agentic AI and NLP (dup)
+  2610.22674 | 2026-10-15 |   3 | Gossip Agents: Reputation through Opinion Dynamics over Evolving Networks (dup)
+  2611.41293 | 2026-11-30 |   0 | Knowing is not using: controlling reactivity in a repeated trust game
+  2611.28704 | 2026-11-21 |   0 | Zero-Trust Formal Methods: AI Agents Build Verified Checkers for Untrusted Solvers
+  2609.39065 | 2026-09-30 |   6 | Can Agents Trust Their Skills? Uncovering Unsafe Chains of Trust in Skill-Based LLM Agents
+  2604.20582 | 2026-04-22 |   3 | Trust, Lies, and Long Memories: Emergent Social Dynamics and Reputation in Multi-Round Avalon with LLM Agents
+  2608.20016 | 2026-08-20 |   3 | Emergence of cooperation: A reputation-modulated reinforcement learning (dup)
+  2608.17312 | 2026-08-18 |   0 | Reputation and institutional certification as complementary trust mechanisms in a single online market
+  2609.24493 | 2026-09-21 |   0 | Payoffs and perception mediate environmental feedback in an N-player trust game with Q-learning

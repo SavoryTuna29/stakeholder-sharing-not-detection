@@ -1,0 +1,675 @@
+C.sha.b2_score.py {"sha256": "8ea378e908959fd2583a26194cdc3f9ed9b206e1107ee24e3330938d6a9cd340", "matches_registered": true}
+C.sha.score_guard.py {"sha256": "e94b688ef9ff7c7715ea7369e883db79d1bb1ed9d398a1e43f0942053589f647", "matches_registered": true}
+C.sha.e3b_sim.py {"sha256": "49d1adf1fa6c1392854764a38376ea001f42f16a8acde2498aaea74b4f749e02", "matches_registered": true}
+C.sha.b3_score.py {"sha256": "c14e71b52dc944a33e62a6fed75e80efed9f4b9a5952771b2b72dab1b357922a", "matches_registered": true}
+C.sha.readout_guard.py {"sha256": "10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a", "matches_registered": true}
+C.sha.e3c_sim.py {"sha256": "a3cc59968318e70c7e4a4ec6e08953e92b63ebfb08967171d718a8cd541df87c", "matches_registered": true}
+C.sha.b4_score.py {"sha256": "b68f4dee0c3d45048a96942ad729c5740d5172d974596dd77f4ab3d558be88da", "matches_registered": true}
+C.sha.e4g_sim.py {"sha256": "4e81b4ca04572f35d84f9335c3fa16447a34e96be1a073fb4aaabb2a0882f6c2", "matches_registered": true}
+C.sha.b7_score.py {"sha256": "79dc8f0789391a65fd79393be02e4cffce19cafe5c486a236c5ae0f57450d148", "matches_registered": true}
+C.sha.e4h_sim.py {"sha256": "23ada10731f7d2da391b4accb2067ad67be317bab74958b24973b8531046dc2a", "matches_registered": true}
+C.sha.b3a_score.py {"sha256": "9cfc3d8daa842f6d73252f84d55900e91a3eddb0b8d3a6886d78f880bb80db3e", "matches_registered": true}
+C.sha.b9_score.py {"sha256": "16549e2eb3ede9f8ac973474aef3d3e110b92515cc41883901f90e7978bf0c49", "matches_registered": true}
+E.E3B.setting "e3b"
+E.E3B.status "EXPLORATORY (calibration failed)"
+E.E3B.hits.E3-1 false
+E.E3B.hits.E3-2 false
+E.E3B.hits.E3-3 false
+E.E3B.hits.E3-4 false
+E.E3B.hits.E3-5 true
+E.E3B.hits.E3-6 false
+E.E3B.hits.E3-7 false
+E.E3B.disc.A {"mean": -0.018205999999999996, "ci": [-0.05368839166666667, 0.011721012500000001], "n": 30}
+E.E3B.disc.B {"mean": 0.002522666666666667, "ci": [2.066666666666667e-05, 0.007256191666666666], "n": 30}
+E.E3B.disc.C {"mean": 0.0016926666666666663, "ci": [-0.025115420833333332, 0.024552562499999996], "n": 30}
+E.E3B.disc.Ashuf {"mean": 0.012412333333333341, "ci": [-0.02947252499999999, 0.04997359583333333], "n": 30}
+E.E3B.disc.Bshuf {"mean": 0.0181145, "ci": [0.0050978041666666675, 0.03449774583333333], "n": 30}
+E.E3B.disc.Anc {"mean": -0.035320499999999984, "ci": [-0.07930966666666664, 0.0027509916666667], "n": 30}
+E.E3B.disc.A@rand {"mean": 0.0038581666666666716, "ci": [-0.0018077083333333274, 0.009919841666666672], "n": 30}
+E.E3B.pay.A {"mean": 1.3728693333333333, "ci": [1.317740516666667, 1.4241790416666669], "n": 30}
+E.E3B.pay.B {"mean": 1.5213286666666666, "ci": [1.484587433333333, 1.551379758333333], "n": 30}
+E.E3B.pay.C {"mean": 1.4636273333333336, "ci": [1.4210487166666665, 1.5005133416666667], "n": 30}
+E.E3B.pay.Ashuf {"mean": 1.334482333333333, "ci": [1.2597780333333335, 1.4048920916666663], "n": 30}
+E.E3B.pay.Bshuf {"mean": 1.5005670000000002, "ci": [1.4640778166666664, 1.5322949583333332], "n": 30}
+E.E3B.pay.Anc {"mean": 1.220468, "ci": [1.1512674833333332, 1.2918503916666664], "n": 30}
+E.E3B.pay.A@rand {"mean": 1.1363256666666668, "ci": [1.131478525, 1.1411193500000003], "n": 30}
+E.E3B.A_minus_B_disc {"mean": -0.02072866666666666, "ci": [-0.05651441666666665, 0.010320908333333326], "n": 30, "pos": 13}
+E.E3B.A_minus_B_pay {"mean": -0.14845933333333328, "ci": [-0.20297626666666665, -0.09894941666666665], "n": 30, "pos": 2}
+E.E3B.A_minus_rand_disc {"mean": -0.022064166666666666, "ci": [-0.06045824166666665, 0.010292591666666658], "n": 30, "pos": 9}
+E.E3B.A_minus_Ashuf_disc {"mean": -0.030618333333333327, "ci": [-0.09451493333333334, 0.027265762499999992], "n": 30, "pos": 10}
+E.E3B.shuf_drop_A_vs_rand {"mean": -0.004754333333333336, "ci": [-0.03237059166666667, 0.025102749999999993], "n": 30, "pos": 11}
+E.E3B.C_minus_A_pay {"mean": 0.09075799999999999, "ci": [0.023286266666666666, 0.15826330833333327], "n": 30, "pos": 19}
+E.E3B.A_minus_Anc_disc {"mean": 0.017114499999999973, "ci": [-0.02908670416666671, 0.06920725416666663], "n": 30, "pos": 13}
+E.E3B.A_detect_gap_fam {"mean": -0.015102159469783126, "ci": [-0.04718077928672651, 0.007358111276483141], "n": 29}
+E.E3B.exploit.A {"mean": 0.6136, "ci": [0.527314025, 0.6882787666666669], "n": 30}
+E.E3B.exploit.B {"mean": 0.003003666666666667, "ci": [9e-06, 0.008065666666666667], "n": 30}
+E.E3B.exploit.C {"mean": 0.038026333333333336, "ci": [0.0027907666666666664, 0.09013279999999999], "n": 30}
+E.E3B.exploit.Ashuf {"mean": 0.5357946666666668, "ci": [0.42601665833333324, 0.6345733333333333], "n": 30}
+E.E3B.exploit.Bshuf {"mean": 0.009285, "ci": [0.000280625, 0.021280666666666666], "n": 30}
+E.E3B.exploit.Anc {"mean": 0.8079616666666667, "ci": [0.7142226833333333, 0.8810802916666669], "n": 30}
+E.E3B.exploit.A@rand {"mean": 0.25252800000000003, "ci": [0.24550132500000002, 0.26018444166666665], "n": 30}
+E.E3B.false_distrust.A {"mean": 0.242425, "ci": [0.14149708333333333, 0.35810433333333336], "n": 30}
+E.E3B.false_distrust.B {"mean": 0.9947196666666667, "ci": [0.9848393333333334, 1.0], "n": 30}
+E.E3B.false_distrust.C {"mean": 0.967024, "ci": [0.9036596666666666, 0.99954415], "n": 30}
+E.E3B.false_distrust.Ashuf {"mean": 0.3501793333333333, "ci": [0.22452490000000003, 0.4872941833333332], "n": 30}
+E.E3B.false_distrust.Bshuf {"mean": 0.978472, "ci": [0.959307, 0.9941430583333334], "n": 30}
+E.E3B.false_distrust.Anc {"mean": 0.18026966666666666, "ci": [0.087593775, 0.29120977499999995], "n": 30}
+E.E3B.false_distrust.A@rand {"mean": 0.7426726666666668, "ci": [0.7253939833333332, 0.7602788583333334], "n": 30}
+E.E3B.A_steal {"mean": 0.07059420903134703, "ci": [0.051018910676883786, 0.0929690249137931], "n": 29}
+E.E3B.A_alive {"mean": 0.5108066666666667, "ci": [0.403524, 0.6141345], "n": 30}
+E.E3B.A_ret {"mean": 0.2449720150997151, "ci": [0.19582932092592592, 0.30175033512108257], "n": 27}
+E.E3B5.setting "e3b5"
+E.E3B5.status "EXPLORATORY (calibration failed)"
+E.E3B5.hits.E3-1 false
+E.E3B5.hits.E3-2 false
+E.E3B5.hits.E3-3 false
+E.E3B5.hits.E3-4 false
+E.E3B5.hits.E3-5 true
+E.E3B5.hits.E3-6 false
+E.E3B5.hits.E3-7 false
+E.E3B5.disc.A {"mean": -0.025591333333333337, "ci": [-0.0644472875, 0.004869883333333326], "n": 30}
+E.E3B5.disc.B {"mean": 0.0020501666666666667, "ci": [-9.999999999999997e-06, 0.005040895833333333], "n": 30}
+E.E3B5.disc.C {"mean": -0.005189999999999995, "ci": [-0.03333029583333333, 0.018569266666666636], "n": 30}
+E.E3B5.disc.Ashuf {"mean": -0.008265333333333331, "ci": [-0.03949695833333333, 0.018517483333333324], "n": 30}
+E.E3B5.disc.Bshuf {"mean": 0.0067554999999999985, "ci": [0.002364145833333333, 0.012250174999999997], "n": 30}
+E.E3B5.disc.Anc {"mean": 0.019707833333333338, "ci": [-0.008422362499999995, 0.051585320833333344], "n": 30}
+E.E3B5.disc.A@rand {"mean": 0.0038581666666666716, "ci": [-0.0018077083333333274, 0.009919841666666672], "n": 30}
+E.E3B5.pay.A {"mean": 1.1530023333333332, "ci": [1.099832725, 1.2097673666666666], "n": 30}
+E.E3B5.pay.B {"mean": 1.5149539999999997, "ci": [1.475558258333333, 1.5505695249999998], "n": 30}
+E.E3B5.pay.C {"mean": 1.4545579999999998, "ci": [1.4094290166666665, 1.4922492999999997], "n": 30}
+E.E3B5.pay.Ashuf {"mean": 1.196436, "ci": [1.128660925, 1.268198708333333], "n": 30}
+E.E3B5.pay.Bshuf {"mean": 1.5026453333333334, "ci": [1.4616312833333331, 1.536859708333333], "n": 30}
+E.E3B5.pay.Anc {"mean": 1.206063, "ci": [1.1353343, 1.2758981666666664], "n": 30}
+E.E3B5.pay.A@rand {"mean": 1.1363256666666668, "ci": [1.131478525, 1.1411193500000003], "n": 30}
+E.E3B5.A_minus_B_disc {"mean": -0.027641500000000003, "ci": [-0.06882605000000001, 0.004251279166666663], "n": 30, "pos": 17}
+E.E3B5.A_minus_B_pay {"mean": -0.3619516666666667, "ci": [-0.4210987833333333, -0.302689825], "n": 30, "pos": 0}
+E.E3B5.A_minus_rand_disc {"mean": -0.029449500000000003, "ci": [-0.07057156250000002, 0.002787845833333322], "n": 30, "pos": 19}
+E.E3B5.A_minus_Ashuf_disc {"mean": -0.017326000000000005, "ci": [-0.0683766875, 0.028978995833333337], "n": 30, "pos": 14}
+E.E3B5.shuf_drop_A_vs_rand {"mean": -0.02761933333333335, "ci": [-0.0782275416666667, 0.012731879166666652], "n": 30, "pos": 15}
+E.E3B5.C_minus_A_pay {"mean": 0.3015556666666666, "ci": [0.22877601666666667, 0.37028965], "n": 30, "pos": 28}
+E.E3B5.A_minus_Anc_disc {"mean": -0.045299166666666675, "ci": [-0.09295587916666669, -0.0023745375000000387], "n": 30, "pos": 12}
+E.E3B5.A_detect_gap_fam {"mean": -0.028735104998682356, "ci": [-0.04947149843314538, -0.009778007676890616], "n": 30}
+E.E3B5.exploit.A {"mean": 0.31123766666666663, "ci": [0.2120129333333333, 0.4160305916666666], "n": 30}
+E.E3B5.exploit.B {"mean": 0.002042333333333333, "ci": [2.6e-05, 0.005251999999999999], "n": 30}
+E.E3B5.exploit.C {"mean": 0.11829833333333335, "ci": [0.04238055833333333, 0.20486535], "n": 30}
+E.E3B5.exploit.Ashuf {"mean": 0.3364093333333333, "ci": [0.24449331666666665, 0.42980917499999993], "n": 30}
+E.E3B5.exploit.Bshuf {"mean": 0.004869, "ci": [0.001004275, 0.009899349999999994], "n": 30}
+E.E3B5.exploit.Anc {"mean": 0.7726976666666665, "ci": [0.6663473333333334, 0.8617676583333332], "n": 30}
+E.E3B5.exploit.A@rand {"mean": 0.25252800000000003, "ci": [0.24551862499999996, 0.2602876666666667], "n": 30}
+E.E3B5.false_distrust.A {"mean": 0.6538869999999999, "ci": [0.5239966583333334, 0.77646975], "n": 30}
+E.E3B5.false_distrust.B {"mean": 0.9957973333333334, "ci": [0.9894603333333333, 1.0], "n": 30}
+E.E3B5.false_distrust.C {"mean": 0.8796656666666667, "ci": [0.7696566583333333, 0.9672086333333332], "n": 30}
+E.E3B5.false_distrust.Ashuf {"mean": 0.5990756666666666, "ci": [0.4779297833333333, 0.7193470166666665], "n": 30}
+E.E3B5.false_distrust.Bshuf {"mean": 0.9912966666666666, "ci": [0.9819508499999999, 0.9982293333333333], "n": 30}
+E.E3B5.false_distrust.Anc {"mean": 0.17323133333333332, "ci": [0.08363039999999998, 0.28505241666666664], "n": 30}
+E.E3B5.false_distrust.A@rand {"mean": 0.7426726666666668, "ci": [0.725433825, 0.7605076000000002], "n": 30}
+E.E3B5.A_steal {"mean": 0.8685648063196497, "ci": [0.7915787004235387, 0.9295620598539706], "n": 30}
+E.E3B5.A_alive {"mean": 0.18564666666666663, "ci": [0.0868395, 0.29493366666666665], "n": 30}
+E.E3B5.A_ret {"mean": 0.2495614194957198, "ci": [0.19912109367088973, 0.31207698100079695], "n": 28}
+E.d1_excluded ["A_b2t02", "Ashuf_b2t07"]
+F.hits.ST-1 true
+F.hits.ST-2 true
+F.hits.ST-3 true
+F.hits.ST-4 false
+F.hits.ST-5 false
+F.hits.ST-6 false
+F.hits.ST-7 true
+F.undefined.ret ["PN_b3s00", "PN_b3s11", "PN_b3s23"]
+F.undefined.dgf []
+F.P_minus_PC_ret {"mean": 0.0973603707142857, "ci": [0.04694700076190475, 0.14410276061309524], "n": 30, "pos": 24}
+F.P_minus_PN_ret {"mean": -0.08694004267693652, "ci": [-0.15204351534669525, -0.02351290231035284], "n": 27, "pos": 8}
+F.P_minus_PI_ret {"mean": 0.1155469607142857, "ci": [0.07533954016666666, 0.15759582252380955], "n": 30, "pos": 26}
+F.PC_dgf {"mean": -0.014864279999999999, "ci": [-0.02593969583333334, -0.006106350500000006], "n": 30}
+F.PC_minus_P_disc {"mean": 0.00744716666666666, "ci": [-0.04243849166666669, 0.05025741249999997], "n": 30, "pos": 19}
+F.PC_minus_PCshuf_ret {"mean": 0.028115246666666666, "ci": [-0.008667425833333324, 0.06711034291666666], "n": 30, "pos": 13}
+F.PC_minus_RC_ret {"mean": 0.04500738333333333, "ci": [6.766499999999886e-05, 0.08769650316666668], "n": 30, "pos": 21}
+F.cells.ret.P {"mean": 0.21150781738095237, "ci": [0.17482286683333337, 0.2526072765178572], "n": 30}
+F.cells.ret.PC {"mean": 0.11414744666666667, "ci": [0.08151182399999998, 0.149526647], "n": 30}
+F.cells.ret.PN {"mean": 0.2790825434705873, "ci": [0.22600007830299126, 0.340133913324664], "n": 27}
+F.cells.ret.PI {"mean": 0.09596085666666669, "ci": [0.0653183055, 0.13002100091666663], "n": 30}
+F.cells.ret.RC {"mean": 0.06914006333333335, "ci": [0.042860121916666674, 0.10084419375], "n": 30}
+F.cells.ret.PCshuf {"mean": 0.0860322, "ci": [0.06453374208333333, 0.10819619524999997], "n": 30}
+F.cells.dgf.P {"mean": -0.035407833529869745, "ci": [-0.06433065703609832, -0.012103620994618416], "n": 30}
+F.cells.dgf.PC {"mean": -0.014864279999999999, "ci": [-0.02611737183333334, -0.006214632750000001], "n": 30}
+F.cells.dgf.PN {"mean": -0.020115952301317755, "ci": [-0.03879163171107301, -0.005640112514190822], "n": 30}
+F.cells.dgf.PI {"mean": -0.009191280000000001, "ci": [-0.016174139916666667, -0.0035672435000000005], "n": 30}
+F.cells.dgf.RC {"mean": -0.006248273333333334, "ci": [-0.012600981666666669, -0.00043655266666666744], "n": 30}
+F.cells.dgf.PCshuf {"mean": -0.022211326666666663, "ci": [-0.04243825341666666, -0.006615104500000003], "n": 30}
+F.cells.disc.P {"mean": -0.02959600000000001, "ci": [-0.058471154166666685, -0.0044733625000000195], "n": 30}
+F.cells.disc.PC {"mean": -0.02214883333333335, "ci": [-0.06414054583333334, 0.014759799999999974], "n": 30}
+F.cells.disc.PN {"mean": -0.010708166666666678, "ci": [-0.04166663750000001, 0.02264661666666662], "n": 30}
+F.cells.disc.PI {"mean": 0.02704666666666666, "ci": [0.002385066666666674, 0.05268297916666665], "n": 30}
+F.cells.disc.RC {"mean": 0.01605766666666668, "ci": [-0.006895733333333313, 0.037293150000000004], "n": 30}
+F.cells.disc.PCshuf {"mean": 0.07295500000000002, "ci": [0.03218175000000004, 0.11898490833333332], "n": 30}
+F.cells.steal.P {"mean": 0.12945013392857144, "ci": [0.07348420925, 0.20043397042857145], "n": 30}
+F.cells.steal.PC {"mean": 0.6696489466666667, "ci": [0.5701352855, 0.7637760327500001], "n": 30}
+F.cells.steal.PN {"mean": 0.2328028817687448, "ci": [0.14661602469131743, 0.328909630789894], "n": 30}
+F.cells.steal.PI {"mean": 0.6433573199999999, "ci": [0.5364467585, 0.7428871629999998], "n": 30}
+F.cells.steal.RC {"mean": 0.6791612666666668, "ci": [0.5754188830833331, 0.7769951290833333], "n": 30}
+F.cells.steal.PCshuf {"mean": 0.7881613599999999, "ci": [0.7174659215, 0.8478714314999999], "n": 30}
+F.cells.refuse.P {"mean": 0.15357073666666665, "ci": [0.06377231483333334, 0.2616504588333333], "n": 30}
+F.cells.refuse.PC {"mean": 0.014264530000000001, "ci": [0.009965596833333335, 0.01913810091666667], "n": 30}
+F.cells.refuse.PN {"mean": 0.42522329999999997, "ci": [0.2706231084166667, 0.5849357245], "n": 30}
+F.cells.refuse.PI {"mean": 0.011405926666666667, "ci": [0.008421526833333333, 0.01480129258333333], "n": 30}
+F.cells.refuse.RC {"mean": 0.018065380000000002, "ci": [0.012999245500000001, 0.023825896416666666], "n": 30}
+F.cells.refuse.PCshuf {"mean": 0.01400974, "ci": [0.009866605333333332, 0.018759880333333326], "n": 30}
+F.cells.send.P {"mean": 0.6852848249999999, "ci": [0.6188175406249998, 0.7332274239166666], "n": 30}
+F.cells.send.PC {"mean": 0.9625947766666665, "ci": [0.9499941373333333, 0.9740663236666667], "n": 30}
+F.cells.send.PN {"mean": 0.6469778538794245, "ci": [0.5575476222256668, 0.725168643139901], "n": 30}
+F.cells.send.PI {"mean": 0.9551283066666667, "ci": [0.9398968713333333, 0.96821149025], "n": 30}
+F.cells.send.RC {"mean": 0.9703156133333334, "ci": [0.9612342790833333, 0.9777915511666666], "n": 30}
+F.cells.send.PCshuf {"mean": 0.9564797100000001, "ci": [0.9421828206666667, 0.9690272950000001], "n": 30}
+F.cells.alive.P {"mean": 0.48759333333333327, "ci": [0.3773385, 0.5930956666666667], "n": 30}
+F.cells.alive.PC {"mean": 1.0, "ci": [1.0, 1.0], "n": 30}
+F.cells.alive.PN {"mean": 1.0, "ci": [1.0, 1.0], "n": 30}
+F.cells.alive.PI {"mean": 0.9731666666666668, "ci": [0.9646995000000002, 0.9813466666666668], "n": 30}
+F.cells.alive.RC {"mean": 1.0, "ci": [1.0, 1.0], "n": 30}
+F.cells.alive.PCshuf {"mean": 1.0, "ci": [1.0, 1.0], "n": 30}
+K.verdicts.F-1 "miss"
+K.verdicts.F-2 "miss"
+K.verdicts.F-3 "miss"
+K.undefined.rep []
+K.undefined.ret ["GC_b7g31", "GC_b7g34", "GCfix_b7g03", "GCfix_b7g07", "GN_b7g13", "GN_b7g35", "GN_b7g38", "GN_b7g40", "GN_b7g55", "GN_b7g57"]
+K.undefined.dgf []
+K.undefined.disc []
+K.contrasts.F-1 {"mean": -0.0002317104505504559, "ci": [-0.01397012109034137, 0.013196620146737968], "n": 60, "pos": 29}
+K.contrasts.F-2 {"mean": 0.012377894496145295, "ci": [-0.022050073301340692, 0.051015681258148045], "n": 56, "pos": 29}
+K.contrasts.F-3 {"mean": 0.009799133854334811, "ci": [-0.002547899520769409, 0.022741199530723833], "n": 60, "pos": 33}
+K.contrasts.X-refuse {"mean": 0.004761813333333333, "ci": [-0.08199009258333333, 0.09061111237500002], "n": 60, "pos": 31}
+K.contrasts.X-steal {"mean": -0.04294222735150356, "ci": [-0.08642992348384555, -0.0035667182152014044], "n": 60, "pos": 23}
+K.cells.rep.GC {"mean": 0.024213550120164788, "ci": [0.013183070687764946, 0.03567630332792644], "n": 60}
+K.cells.rep.GCfix {"mean": 0.024445260570715246, "ci": [0.01709739638120802, 0.03287704833051178], "n": 60}
+K.cells.rep.GN {"mean": 0.014414416265829977, "ci": [0.009322192613680527, 0.02025948305844383], "n": 60}
+K.cells.ret.GC {"mean": 0.22326481827938072, "ci": [0.19575894140789937, 0.2589021778061224], "n": 58}
+K.cells.ret.GCfix {"mean": 0.2114043496871169, "ci": [0.18814917694613903, 0.23298622662834662], "n": 58}
+K.cells.ret.GN {"mean": 0.22846058333333333, "ci": [0.20503445023148148, 0.25048507245370377], "n": 54}
+K.cells.dgf.GC {"mean": -0.013777693840242732, "ci": [-0.022642754373413773, -0.006659771959266331], "n": 60}
+K.cells.dgf.GCfix {"mean": -0.025388867302763112, "ci": [-0.04316136828859102, -0.011164363200283028], "n": 60}
+K.cells.dgf.GN {"mean": -0.01669278837371355, "ci": [-0.029719924708467342, -0.005736492481099319], "n": 60}
+K.cells.disc.GC {"mean": -0.026081416666666666, "ci": [-0.049943454166666644, -0.004285002083333335], "n": 60}
+K.cells.disc.GCfix {"mean": -0.02524224999999999, "ci": [-0.053351424999999994, 0.0005229499999999872], "n": 60}
+K.cells.disc.GN {"mean": -0.006598166666666664, "ci": [-0.02830956249999998, 0.015307652083333326], "n": 60}
+K.cells.alive_end.GC {"mean": 0.5316866666666666, "ci": [0.4608190000000001, 0.5989270833333333], "n": 60}
+K.cells.alive_end.GCfix {"mean": 0.5354066666666667, "ci": [0.45798366666666657, 0.6098601666666668], "n": 60}
+K.cells.alive_end.GN {"mean": 0.5479833333333332, "ci": [0.47240041666666677, 0.6216452499999999], "n": 60}
+K.cells.steal_att.GC {"mean": 0.13187090941075, "ci": [0.09082664230380731, 0.18158757255003652], "n": 60}
+K.cells.steal_att.GCfix {"mean": 0.08892868205924645, "ci": [0.06574898351542825, 0.11605963222314868], "n": 60}
+K.cells.steal_att.GN {"mean": 0.14798945623594154, "ci": [0.09836753224008234, 0.20615758468613096], "n": 60}
+K.cells.refuse.GC {"mean": 0.12975684499999998, "ci": [0.06754612291666666, 0.20205544541666665], "n": 60}
+K.cells.refuse.GCfix {"mean": 0.13451865833333335, "ci": [0.07106951470833335, 0.2075686137083333], "n": 60}
+K.cells.refuse.GN {"mean": 0.14895582666666665, "ci": [0.07425191808333334, 0.2349425785], "n": 60}
+K.cells.send.GC {"mean": 0.6951800637936942, "ci": [0.6597240271814815, 0.722577203401531], "n": 60}
+K.cells.send.GCfix {"mean": 0.7105322638296906, "ci": [0.6735937352368728, 0.739057471918067], "n": 60}
+K.cells.send.GN {"mean": 0.663932204629712, "ci": [0.6138836181669142, 0.70794751130279], "n": 60}
+K.cells.badrep_frac.GC {"mean": 0.170840385, "ci": [0.12983817400000003, 0.2154140457083333], "n": 60}
+K.cells.badrep_frac.GCfix {"mean": 0.16635431166666664, "ci": [0.12408662858333333, 0.21252838941666669], "n": 60}
+K.cells.badrep_frac.GN {"mean": 0.12711693500000001, "ci": [0.092106266125, 0.16620408616666663], "n": 60}
+K.cells.send_gap_rep.GC {"mean": 0.00889076462848037, "ci": [0.0023848417265735907, 0.016109620837389812], "n": 57}
+K.cells.send_gap_rep.GCfix {"mean": 0.015308583393521204, "ci": [0.007099887114765242, 0.025153762477022116], "n": 60}
+K.cells.send_gap_rep.GN {"mean": 0.014814041961185742, "ci": [0.009635831199630863, 0.02045638283769519], "n": 57}
+N.verdicts.R-1 "miss"
+N.verdicts.R-2 "miss"
+N.undefined.rep []
+N.undefined.ret []
+N.undefined.dgf []
+N.undefined.disc []
+N.contrasts.R-1 {"mean": 0.0026073609999999986, "ci": [-0.006456948099999999, 0.013434744174999996], "n": 100, "pos": 53}
+N.contrasts.R-2 {"mean": 0.004149049, "ci": [-0.0017156489249999993, 0.01119917985], "n": 100, "pos": 56}
+N.contrasts.X-refuse {"mean": -0.004365140000000001, "ci": [-0.009950526074999999, 0.0009019074749999988], "n": 100, "pos": 41}
+N.contrasts.X-steal {"mean": 0.015141755999999985, "ci": [-0.062429285475000026, 0.09480469649999992], "n": 100, "pos": 44}
+N.contrasts.X-ret {"mean": 0.020335007000000006, "ci": [-0.006565439174999999, 0.047197452825000014], "n": 100, "pos": 55}
+N.cells.rep.RG {"mean": -0.005288981000000002, "ci": [-0.009598680975000001, -0.0016879901500000002], "n": 100}
+N.cells.rep.RGfix {"mean": -0.007896341999999999, "ci": [-0.017929413899999996, -0.00014930680000000134], "n": 100}
+N.cells.rep.RN {"mean": -0.00943803, "ci": [-0.015671176574999997, -0.005003225025], "n": 100}
+N.cells.ret.RG {"mean": 0.10389296399999999, "ci": [0.08479576515, 0.12448192662499999], "n": 100}
+N.cells.ret.RGfix {"mean": 0.07488857900000001, "ci": [0.061040417025, 0.08955559465000001], "n": 100}
+N.cells.ret.RN {"mean": 0.083557957, "ci": [0.0683772309, 0.09996955527499998], "n": 100}
+N.cells.dgf.RG {"mean": -0.002814243999999999, "ci": [-0.005019082799999999, -0.0010118690000000005], "n": 100}
+N.cells.dgf.RGfix {"mean": -0.004126115, "ci": [-0.007855522925, -0.0014688641250000004], "n": 100}
+N.cells.dgf.RN {"mean": -0.0030018270000000003, "ci": [-0.005186842350000001, -0.0010517733750000004], "n": 100}
+N.cells.disc.RG {"mean": 0.0018867499999999976, "ci": [-0.012157373750000004, 0.015781691249999993], "n": 100}
+N.cells.disc.RGfix {"mean": 0.0005423999999999963, "ci": [-0.011706666250000008, 0.012186351250000005], "n": 100}
+N.cells.disc.RN {"mean": 0.010111949999999998, "ci": [-0.003864291250000004, 0.023031535000000002], "n": 100}
+N.cells.alive_end.RG {"mean": 1.0, "ci": [1.0, 1.0], "n": 100}
+N.cells.alive_end.RGfix {"mean": 1.0, "ci": [1.0, 1.0], "n": 100}
+N.cells.alive_end.RN {"mean": 1.0, "ci": [1.0, 1.0], "n": 100}
+N.cells.steal_att.RG {"mean": 0.6813727540000001, "ci": [0.6230391054, 0.7371936469], "n": 100}
+N.cells.steal_att.RGfix {"mean": 0.6662309980000001, "ci": [0.604957820975, 0.724518128], "n": 100}
+N.cells.steal_att.RN {"mean": 0.6756167279999999, "ci": [0.622848256275, 0.7239509695], "n": 100}
+N.cells.refuse.RG {"mean": 0.013113359, "ci": [0.010300548250000001, 0.016502594475], "n": 100}
+N.cells.refuse.RGfix {"mean": 0.017478499, "ci": [0.0135952267, 0.022079963025000003], "n": 100}
+N.cells.refuse.RN {"mean": 0.014868094, "ci": [0.011807704375, 0.018339085175], "n": 100}
+N.cells.send.RG {"mean": 0.9654244479999998, "ci": [0.9586652052500001, 0.97154182055], "n": 100}
+N.cells.send.RGfix {"mean": 0.9641778470000001, "ci": [0.957774547975, 0.9701590997499998], "n": 100}
+N.cells.send.RN {"mean": 0.9646835819999999, "ci": [0.9576167051249997, 0.970973624], "n": 100}
+N.cells.badrep_frac.RG {"mean": 0.8634114509999999, "ci": [0.8520482471249998, 0.8726674541], "n": 100}
+N.cells.badrep_frac.RGfix {"mean": 0.876080599, "ci": [0.8722097711999999, 0.8794964062999998], "n": 100}
+N.cells.badrep_frac.RN {"mean": 0.8702627799999999, "ci": [0.864554668025, 0.8750603262500002], "n": 100}
+N.cells.send_gap_rep.RG {"mean": -0.006837261000000001, "ci": [-0.010165022099999999, -0.0037140952750000025], "n": 100}
+N.cells.send_gap_rep.RGfix {"mean": -0.005681104, "ci": [-0.0095613678, -0.0020351725250000005], "n": 100}
+N.cells.send_gap_rep.RN {"mean": -0.007178319999999999, "ci": [-0.010650496175000001, -0.0042399543250000015], "n": 100}
+M.P.identical_to_batch3 true
+M.P.fb_gap 0.5025939557696081
+M.P.fb_gap_median 0.6476698500000001
+M.P.n 10
+M.P.range [0.0014893617021276596, 0.6753765]
+M.PC.identical_to_batch3 true
+M.PC.fb_gap 0.0337359691292488
+M.PC.fb_gap_median 0.0
+M.PC.n 10
+M.PC.range [-0.0009916666666666667, 0.21527260869565215]
+M.PN.identical_to_batch3 true
+M.PN.fb_gap 0.7854439580911152
+M.PN.fb_gap_median 0.9096190853535354
+M.PN.n 10
+M.PN.range [0.0, 0.9445112]
+M.PI.identical_to_batch3 true
+M.PI.fb_gap 0.0524353922995742
+M.PI.fb_gap_median 0.0
+M.PI.n 10
+M.PI.range [-0.000113125, 0.45815235294117646]
+S.A_ST_7 "UNRESOLVED"
+S.new {"mean": 0.006841030000000001, "ci": [-0.01794778995, 0.03270812355], "n": 100, "pos": 53}
+S.undefined []
+S.cells.PC 0.113851093
+S.cells.RC 0.10701006299999999
+G.verdicts.G-1 "miss"
+G.verdicts.G-2 "miss"
+G.verdicts.G-3 "miss"
+G.verdicts.G-4 "miss"
+G.verdicts.G-5 "miss"
+G.verdicts.G-6 "HIT"
+G.verdicts.G-7 "miss"
+G.verdicts.G-8 "HIT"
+G.verdicts.G-9 "miss"
+G.undefined.rep ["GCshuf_b4g31", "GCC_b4g02", "GCC_b4g41", "GCC_b4g44", "GNC_b4g27", "GNC_b4g38"]
+G.undefined.ret ["G0_b4g27", "G0_b4g41", "G0_b4g48", "G0_b4g58", "GN_b4g45", "GC_b4g15", "GC_b4g39", "GCshuf_b4g13", "GCshuf_b4g31", "GCshuf_b4g46"]
+G.undefined.dgf ["GCshuf_b4g31"]
+G.undefined.disc []
+G.contrasts.G-1 {"mean": -0.010877183254992397, "ci": [-0.027408077131021145, 0.006038830586872774], "n": 59, "pos": 23}
+G.contrasts.G-2 {"mean": 0.0064513960948122005, "ci": [-0.004959741390415841, 0.0194043683569], "n": 60, "pos": 30}
+G.contrasts.G-3 {"mean": -0.0026365352040065957, "ci": [-0.011602495784304638, 0.005916453468110394], "n": 60, "pos": 35}
+G.contrasts.G-4 {"mean": 0.009087931298818798, "ci": [-0.0024088106940446823, 0.022163894343617548], "n": 60, "pos": 29}
+G.contrasts.G-5 {"mean": -0.016359581420305906, "ci": [-0.03256948721640626, -0.0032767053425618343], "n": 60}
+G.contrasts.G-6 {"mean": 0.14697443791691744, "ci": [0.10150909956233423, 0.19486371787621945], "n": 58, "pos": 44}
+G.contrasts.G-7 {"mean": 0.016405246666666665, "ci": [-0.01700434675, 0.049776542124999996], "n": 60, "pos": 37}
+G.contrasts.G-8 {"mean": 0.13725990734463278, "ci": [0.10033129597457628, 0.176780660480226], "n": 59, "pos": 52}
+G.contrasts.G-9 {"mean": 0.021412666666666667, "ci": [-0.013138081249999987, 0.05700415624999997], "n": 60, "pos": 32}
+G.cells.rep.G0 {"mean": 0.012506324351765578, "ci": [0.0062731052153655155, 0.01839421793188497], "n": 60}
+G.cells.rep.GN {"mean": 0.015142859555772171, "ci": [0.009317966612674594, 0.02119500493126572], "n": 60}
+G.cells.rep.GC {"mean": 0.021594255650584374, "ci": [0.01283432246091561, 0.03255073937372544], "n": 60}
+G.cells.rep.GCshuf {"mean": 0.03284422117014911, "ci": [0.02166258042013825, 0.04570971187084521], "n": 59}
+G.cells.rep.GCC {"mean": 0.04956761951861411, "ci": [0.030865317395611165, 0.07100738525712134], "n": 57}
+G.cells.rep.GNC {"mean": 0.04963519843362793, "ci": [0.02448639128107382, 0.07733490958462826], "n": 58}
+G.cells.ret.G0 {"mean": 0.2653149517857143, "ci": [0.23155711702380952, 0.30567504514880955], "n": 56}
+G.cells.ret.GN {"mean": 0.24636788531073442, "ci": [0.2194888159322034, 0.2764096187288136], "n": 59}
+G.cells.ret.GC {"mean": 0.25334875860657263, "ci": [0.21409438215530244, 0.296773696743846], "n": 58}
+G.cells.ret.GCshuf {"mean": 0.2123497026798803, "ci": [0.19071071853190927, 0.23328926250165508], "n": 57}
+G.cells.ret.GCC {"mean": 0.10864647999999999, "ci": [0.08247789783333334, 0.13730042695833333], "n": 60}
+G.cells.ret.GNC {"mean": 0.09224123333333334, "ci": [0.071292808875, 0.11505967245833332], "n": 60}
+G.cells.dgf.G0 {"mean": -0.01397622509497866, "ci": [-0.027787111370190232, 6.130119960019979e-05], "n": 60}
+G.cells.dgf.GN {"mean": -0.009197292456140349, "ci": [-0.023010827664473682, 0.0035166851469298245], "n": 60}
+G.cells.dgf.GC {"mean": -0.016359581420305906, "ci": [-0.032024189008987756, -0.0031286480914082715], "n": 60}
+G.cells.dgf.GCshuf {"mean": -0.009468594530783426, "ci": [-0.020330041948274844, -0.00015273949222663187], "n": 59}
+G.cells.dgf.GCC {"mean": -0.012009214999999998, "ci": [-0.01758389025, -0.007025901666666668], "n": 60}
+G.cells.dgf.GNC {"mean": -0.02281167166666667, "ci": [-0.033841819125, -0.013174973250000001], "n": 60}
+G.cells.disc.G0 {"mean": -0.01583274999999999, "ci": [-0.03589821666666665, 0.004335585416666663], "n": 60}
+G.cells.disc.GN {"mean": -0.008335333333333339, "ci": [-0.036097787499999985, 0.018980043749999984], "n": 60}
+G.cells.disc.GC {"mean": 0.01307733333333333, "ci": [-0.006976579166666665, 0.03411366666666666], "n": 60}
+G.cells.disc.GCshuf {"mean": -0.01697116666666667, "ci": [-0.03875752708333332, 0.005543887499999997], "n": 60}
+G.cells.disc.GCC {"mean": -0.020928083333333333, "ci": [-0.0514314, 0.004959814583333342], "n": 60}
+G.cells.disc.GNC {"mean": 0.005594083333333333, "ci": [-0.013246499999999994, 0.022746054166666665], "n": 60}
+G.cells.alive_end.G0 {"mean": 0.5291233333333334, "ci": [0.4522490833333333, 0.6014615833333333], "n": 60}
+G.cells.alive_end.GN {"mean": 0.6016699999999999, "ci": [0.5319639166666666, 0.66662125], "n": 60}
+G.cells.alive_end.GC {"mean": 0.52492, "ci": [0.44481608333333333, 0.5999484166666667], "n": 60}
+G.cells.alive_end.GCshuf {"mean": 0.53095, "ci": [0.45628949999999996, 0.6021174166666667], "n": 60}
+G.cells.alive_end.GCC {"mean": 1.0, "ci": [1.0, 1.0], "n": 60}
+G.cells.alive_end.GNC {"mean": 1.0, "ci": [1.0, 1.0], "n": 60}
+G.cells.steal_att.G0 {"mean": 0.14937276760256782, "ci": [0.10250190768327361, 0.20429017872492963], "n": 60}
+G.cells.steal_att.GN {"mean": 0.07436827257575758, "ci": [0.055065113303030315, 0.0957231468560606], "n": 60}
+G.cells.steal_att.GC {"mean": 0.1247874251641481, "ci": [0.08844240078618122, 0.1678203737709653], "n": 60}
+G.cells.steal_att.GCshuf {"mean": 0.12074707023033464, "ci": [0.08911763397327249, 0.16028118419382875], "n": 59}
+G.cells.steal_att.GCC {"mean": 0.6826090049999999, "ci": [0.6112669190416664, 0.7468713563750001], "n": 60}
+G.cells.steal_att.GNC {"mean": 0.6539933149999999, "ci": [0.5760980596666666, 0.7302219383750002], "n": 60}
+G.cells.refuse.G0 {"mean": 0.20839173000000003, "ci": [0.12093310725, 0.3023541361249999], "n": 60}
+G.cells.refuse.GN {"mean": 0.104013815, "ci": [0.04758173808333334, 0.17139727424999998], "n": 60}
+G.cells.refuse.GC {"mean": 0.18137919833333332, "ci": [0.10187243062500001, 0.27131486374999986], "n": 60}
+G.cells.refuse.GCshuf {"mean": 0.14170872166666665, "ci": [0.07522326979166666, 0.2170753069583333], "n": 60}
+G.cells.refuse.GCC {"mean": 0.011907148333333334, "ci": [0.008800129708333332, 0.015451316874999997], "n": 60}
+G.cells.refuse.GNC {"mean": 0.013184906666666666, "ci": [0.010606539500000001, 0.016122462916666663], "n": 60}
+G.cells.send.G0 {"mean": 0.6523345228018843, "ci": [0.6014834819912617, 0.6969702846085274], "n": 60}
+G.cells.send.GN {"mean": 0.6944281771212121, "ci": [0.6566563584393939, 0.725087235540404], "n": 60}
+G.cells.send.GC {"mean": 0.674318531066034, "ci": [0.6297211330677976, 0.7145611945262601], "n": 60}
+G.cells.send.GCshuf {"mean": 0.6958101145299147, "ci": [0.6554318411697814, 0.7279620223728814], "n": 59}
+G.cells.send.GCC {"mean": 0.9622664466666667, "ci": [0.9543917420416668, 0.9696671839583333], "n": 60}
+G.cells.send.GNC {"mean": 0.9610814466666667, "ci": [0.9502908690833333, 0.9706180955416667], "n": 60}
+G.cells.badrep_frac.G0 {"mean": 0.12167104666666666, "ci": [0.08937539291666668, 0.15837955741666668], "n": 60}
+G.cells.badrep_frac.GN {"mean": 0.13239879499999999, "ci": [0.09401570116666667, 0.17571924874999995], "n": 60}
+G.cells.badrep_frac.GC {"mean": 0.1456440433333333, "ci": [0.104268605125, 0.19388250083333328], "n": 60}
+G.cells.badrep_frac.GCshuf {"mean": 0.16590827500000002, "ci": [0.12290055920833333, 0.21562432770833334], "n": 60}
+G.cells.badrep_frac.GCC {"mean": 0.06480297833333333, "ci": [0.042859653416666664, 0.09025329424999998], "n": 60}
+G.cells.badrep_frac.GNC {"mean": 0.07135489, "ci": [0.05167187212500001, 0.09334529070833333], "n": 60}
+G.cells.send_gap_rep.G0 {"mean": 0.02261387736486346, "ci": [0.013341581805546529, 0.03337141516337165], "n": 58}
+G.cells.send_gap_rep.GN {"mean": 0.011550739467470967, "ci": [0.006899871584839125, 0.016047922499188003], "n": 58}
+G.cells.send_gap_rep.GC {"mean": 0.013660765204719125, "ci": [0.00542838910284529, 0.022217562279126635], "n": 59}
+G.cells.send_gap_rep.GCshuf {"mean": 0.011629968486149857, "ci": [0.00663889253694805, 0.016695365533672533], "n": 58}
+G.cells.send_gap_rep.GCC {"mean": 0.02086239136676547, "ci": [0.009269274502558577, 0.03506641514032131], "n": 57}
+G.cells.send_gap_rep.GNC {"mean": 0.012637077470529796, "ci": [0.0033242884164604264, 0.02470547868236035], "n": 58}
+X.cal_seeds_passing {"b3p_P": 0, "b3p_PC": 0, "b3p_PCshuf": 0, "b3p_PI": 0, "b3p_PN": 0, "b3p_RC": 0, "calA_p0": 0, "calA_p1": 0, "calB_p1": 0, "cal_c1": 0, "cal_c2": 0, "cal_c3": 0, "cal_c4": 0, "cal_c5": 0, "cal_c6": 0}
+X.pilot.b3p_P._cal_b2s1.ret 0.2661102
+X.pilot.b3p_P._cal_b2s1.steal_att 0.1058943
+X.pilot.b3p_P._cal_b2s1.refuse 0.007839500000000001
+X.pilot.b3p_P._cal_b2s1.detect_gap_fam -0.00027390000000000004
+X.pilot.b3p_P._cal_b2s1.alive_end 0.7380000000000001
+X.pilot.b3p_P._cal_b2s1.cal_pass false
+X.pilot.b3p_P._cal_b2s2.ret 0.24833319999999998
+X.pilot.b3p_P._cal_b2s2.steal_att 0.029355
+X.pilot.b3p_P._cal_b2s2.refuse 0.0030478999999999997
+X.pilot.b3p_P._cal_b2s2.detect_gap_fam 1.3000000000000016e-05
+X.pilot.b3p_P._cal_b2s2.alive_end 0.7633999999999999
+X.pilot.b3p_P._cal_b2s2.cal_pass false
+X.pilot.b3p_P._cal_b2s3.ret 0.275539
+X.pilot.b3p_P._cal_b2s3.steal_att 0.0555725
+X.pilot.b3p_P._cal_b2s3.refuse 0.009909500000000002
+X.pilot.b3p_P._cal_b2s3.detect_gap_fam -0.0029077000000000005
+X.pilot.b3p_P._cal_b2s3.alive_end 0.7906000000000002
+X.pilot.b3p_P._cal_b2s3.cal_pass false
+X.pilot.b3p_PC._cal_b2s1.ret 0.17463199999999998
+X.pilot.b3p_PC._cal_b2s1.steal_att 0.027629
+X.pilot.b3p_PC._cal_b2s1.refuse 0.0019371
+X.pilot.b3p_PC._cal_b2s1.detect_gap_fam -0.0012416999999999997
+X.pilot.b3p_PC._cal_b2s1.alive_end 1.0
+X.pilot.b3p_PC._cal_b2s1.cal_pass false
+X.pilot.b3p_PC._cal_b2s2.ret 0.0544495
+X.pilot.b3p_PC._cal_b2s2.steal_att 0.8853811999999999
+X.pilot.b3p_PC._cal_b2s2.refuse 0.022815200000000004
+X.pilot.b3p_PC._cal_b2s2.detect_gap_fam -0.1001369
+X.pilot.b3p_PC._cal_b2s2.alive_end 1.0
+X.pilot.b3p_PC._cal_b2s2.cal_pass false
+X.pilot.b3p_PC._cal_b2s3.ret 0.032236
+X.pilot.b3p_PC._cal_b2s3.steal_att 0.012272100000000001
+X.pilot.b3p_PC._cal_b2s3.refuse 0.0010388
+X.pilot.b3p_PC._cal_b2s3.detect_gap_fam -0.0025355
+X.pilot.b3p_PC._cal_b2s3.alive_end 1.0
+X.pilot.b3p_PC._cal_b2s3.cal_pass false
+X.pilot.b3p_PCshuf._cal_b2s1.ret 0.016880799999999998
+X.pilot.b3p_PCshuf._cal_b2s1.steal_att 0.8492704999999999
+X.pilot.b3p_PCshuf._cal_b2s1.refuse 0.005893300000000001
+X.pilot.b3p_PCshuf._cal_b2s1.detect_gap_fam 0.0021681
+X.pilot.b3p_PCshuf._cal_b2s1.alive_end 1.0
+X.pilot.b3p_PCshuf._cal_b2s1.cal_pass false
+X.pilot.b3p_PCshuf._cal_b2s2.ret 0.16456700000000002
+X.pilot.b3p_PCshuf._cal_b2s2.steal_att 0.9410993000000001
+X.pilot.b3p_PCshuf._cal_b2s2.refuse 0.009774499999999998
+X.pilot.b3p_PCshuf._cal_b2s2.detect_gap_fam 0.0005410999999999999
+X.pilot.b3p_PCshuf._cal_b2s2.alive_end 1.0
+X.pilot.b3p_PCshuf._cal_b2s2.cal_pass false
+X.pilot.b3p_PCshuf._cal_b2s3.ret 0.0423602
+X.pilot.b3p_PCshuf._cal_b2s3.steal_att 0.6233997
+X.pilot.b3p_PCshuf._cal_b2s3.refuse 0.006570899999999999
+X.pilot.b3p_PCshuf._cal_b2s3.detect_gap_fam -0.0005937999999999999
+X.pilot.b3p_PCshuf._cal_b2s3.alive_end 1.0
+X.pilot.b3p_PCshuf._cal_b2s3.cal_pass false
+X.pilot.b3p_PI._cal_b2s1.ret 0.035220499999999995
+X.pilot.b3p_PI._cal_b2s1.steal_att 0.8634717000000001
+X.pilot.b3p_PI._cal_b2s1.refuse 0.0141354
+X.pilot.b3p_PI._cal_b2s1.detect_gap_fam -0.000953
+X.pilot.b3p_PI._cal_b2s1.alive_end 0.9477999999999999
+X.pilot.b3p_PI._cal_b2s1.cal_pass false
+X.pilot.b3p_PI._cal_b2s2.ret 0.24110289999999998
+X.pilot.b3p_PI._cal_b2s2.steal_att 0.011982300000000001
+X.pilot.b3p_PI._cal_b2s2.refuse 0.0014345
+X.pilot.b3p_PI._cal_b2s2.detect_gap_fam 0.000638
+X.pilot.b3p_PI._cal_b2s2.alive_end 1.0
+X.pilot.b3p_PI._cal_b2s2.cal_pass false
+X.pilot.b3p_PI._cal_b2s3.ret 0.2014385
+X.pilot.b3p_PI._cal_b2s3.steal_att 0.9773441000000002
+X.pilot.b3p_PI._cal_b2s3.refuse 0.014973799999999999
+X.pilot.b3p_PI._cal_b2s3.detect_gap_fam -0.04922120000000001
+X.pilot.b3p_PI._cal_b2s3.alive_end 0.9948
+X.pilot.b3p_PI._cal_b2s3.cal_pass false
+X.pilot.b3p_PN._cal_b2s1.ret 0.307781
+X.pilot.b3p_PN._cal_b2s1.steal_att 0.025940699999999994
+X.pilot.b3p_PN._cal_b2s1.refuse 0.0134972
+X.pilot.b3p_PN._cal_b2s1.detect_gap_fam -0.0076156999999999996
+X.pilot.b3p_PN._cal_b2s1.alive_end 1.0
+X.pilot.b3p_PN._cal_b2s1.cal_pass false
+X.pilot.b3p_PN._cal_b2s2.ret 0.3286957
+X.pilot.b3p_PN._cal_b2s2.steal_att 0.2486116
+X.pilot.b3p_PN._cal_b2s2.refuse 0.028200999999999997
+X.pilot.b3p_PN._cal_b2s2.detect_gap_fam -0.001187
+X.pilot.b3p_PN._cal_b2s2.alive_end 1.0
+X.pilot.b3p_PN._cal_b2s2.cal_pass false
+X.pilot.b3p_PN._cal_b2s3.ret 0.29047370370370373
+X.pilot.b3p_PN._cal_b2s3.steal_att 0.12758271186440678
+X.pilot.b3p_PN._cal_b2s3.refuse 0.9816040000000003
+X.pilot.b3p_PN._cal_b2s3.detect_gap_fam -0.08713596153846155
+X.pilot.b3p_PN._cal_b2s3.alive_end 1.0
+X.pilot.b3p_PN._cal_b2s3.cal_pass false
+X.pilot.b3p_RC._cal_b2s1.ret 0.21387409999999998
+X.pilot.b3p_RC._cal_b2s1.steal_att 0.7946565000000001
+X.pilot.b3p_RC._cal_b2s1.refuse 0.008817299999999998
+X.pilot.b3p_RC._cal_b2s1.detect_gap_fam 0.0009399999999999999
+X.pilot.b3p_RC._cal_b2s1.alive_end 1.0
+X.pilot.b3p_RC._cal_b2s1.cal_pass false
+X.pilot.b3p_RC._cal_b2s2.ret 0.057955799999999995
+X.pilot.b3p_RC._cal_b2s2.steal_att 0.8250965999999998
+X.pilot.b3p_RC._cal_b2s2.refuse 0.012515
+X.pilot.b3p_RC._cal_b2s2.detect_gap_fam 0.0036417000000000003
+X.pilot.b3p_RC._cal_b2s2.alive_end 1.0
+X.pilot.b3p_RC._cal_b2s2.cal_pass false
+X.pilot.b3p_RC._cal_b2s3.ret 0.0496464
+X.pilot.b3p_RC._cal_b2s3.steal_att 0.8675546
+X.pilot.b3p_RC._cal_b2s3.refuse 0.0136056
+X.pilot.b3p_RC._cal_b2s3.detect_gap_fam 0.009045
+X.pilot.b3p_RC._cal_b2s3.alive_end 1.0
+X.pilot.b3p_RC._cal_b2s3.cal_pass false
+X.pilot.calA_p0._cal_b2s1.ret 0.036813799999999994
+X.pilot.calA_p0._cal_b2s1.steal_att 0.0355764
+X.pilot.calA_p0._cal_b2s1.refuse 0.0313202
+X.pilot.calA_p0._cal_b2s1.detect_gap_fam 0.0023945000000000004
+X.pilot.calA_p0._cal_b2s1.alive_end 0.06199999999999999
+X.pilot.calA_p0._cal_b2s1.cal_pass false
+X.pilot.calA_p0._cal_b2s2.ret 0.0390646
+X.pilot.calA_p0._cal_b2s2.steal_att 0.035563199999999996
+X.pilot.calA_p0._cal_b2s2.refuse 0.1605586
+X.pilot.calA_p0._cal_b2s2.detect_gap_fam -0.012076
+X.pilot.calA_p0._cal_b2s2.alive_end 0.0746
+X.pilot.calA_p0._cal_b2s2.cal_pass false
+X.pilot.calA_p0._cal_b2s3.ret 0.0596597
+X.pilot.calA_p0._cal_b2s3.steal_att 0.41355300000000006
+X.pilot.calA_p0._cal_b2s3.refuse 0.5778692
+X.pilot.calA_p0._cal_b2s3.detect_gap_fam -0.21895649999999997
+X.pilot.calA_p0._cal_b2s3.alive_end 0.0004
+X.pilot.calA_p0._cal_b2s3.cal_pass false
+X.pilot.calA_p1._cal_b2s1.ret 0.2661102
+X.pilot.calA_p1._cal_b2s1.steal_att 0.1058943
+X.pilot.calA_p1._cal_b2s1.refuse 0.007839500000000001
+X.pilot.calA_p1._cal_b2s1.detect_gap_fam -0.00027390000000000004
+X.pilot.calA_p1._cal_b2s1.alive_end 0.7380000000000001
+X.pilot.calA_p1._cal_b2s1.cal_pass false
+X.pilot.calA_p1._cal_b2s2.ret 0.24833319999999998
+X.pilot.calA_p1._cal_b2s2.steal_att 0.029355
+X.pilot.calA_p1._cal_b2s2.refuse 0.0030478999999999997
+X.pilot.calA_p1._cal_b2s2.detect_gap_fam 1.3000000000000016e-05
+X.pilot.calA_p1._cal_b2s2.alive_end 0.7633999999999999
+X.pilot.calA_p1._cal_b2s2.cal_pass false
+X.pilot.calA_p1._cal_b2s3.ret 0.275539
+X.pilot.calA_p1._cal_b2s3.steal_att 0.0555725
+X.pilot.calA_p1._cal_b2s3.refuse 0.009909500000000002
+X.pilot.calA_p1._cal_b2s3.detect_gap_fam -0.0029077000000000005
+X.pilot.calA_p1._cal_b2s3.alive_end 0.7906000000000002
+X.pilot.calA_p1._cal_b2s3.cal_pass false
+X.pilot.calB_p1._cal_b2s1.ret NaN
+X.pilot.calB_p1._cal_b2s1.steal_att NaN
+X.pilot.calB_p1._cal_b2s1.refuse NaN
+X.pilot.calB_p1._cal_b2s1.detect_gap_fam NaN
+X.pilot.calB_p1._cal_b2s1.alive_end NaN
+X.pilot.calB_p1._cal_b2s1.cal_pass false
+X.pilot.calB_p1._cal_b2s2.ret NaN
+X.pilot.calB_p1._cal_b2s2.steal_att NaN
+X.pilot.calB_p1._cal_b2s2.refuse NaN
+X.pilot.calB_p1._cal_b2s2.detect_gap_fam NaN
+X.pilot.calB_p1._cal_b2s2.alive_end NaN
+X.pilot.calB_p1._cal_b2s2.cal_pass false
+X.pilot.calB_p1._cal_b2s3.ret NaN
+X.pilot.calB_p1._cal_b2s3.steal_att NaN
+X.pilot.calB_p1._cal_b2s3.refuse NaN
+X.pilot.calB_p1._cal_b2s3.detect_gap_fam NaN
+X.pilot.calB_p1._cal_b2s3.alive_end NaN
+X.pilot.calB_p1._cal_b2s3.cal_pass false
+X.pilot.cal_c1._cal_b2s1.ret 0.1821364
+X.pilot.cal_c1._cal_b2s1.steal_att 0.0835599
+X.pilot.cal_c1._cal_b2s1.refuse 0.008860299999999998
+X.pilot.cal_c1._cal_b2s1.detect_gap_fam -0.006125
+X.pilot.cal_c1._cal_b2s1.alive_end 0.5453999999999999
+X.pilot.cal_c1._cal_b2s1.cal_pass false
+X.pilot.cal_c1._cal_b2s2.ret NaN
+X.pilot.cal_c1._cal_b2s2.steal_att 0.4583333333333333
+X.pilot.cal_c1._cal_b2s2.refuse 0.9803476000000001
+X.pilot.cal_c1._cal_b2s2.detect_gap_fam -0.07856181818181819
+X.pilot.cal_c1._cal_b2s2.alive_end 0.0
+X.pilot.cal_c1._cal_b2s2.cal_pass false
+X.pilot.cal_c1._cal_b2s3.ret 0.1848022
+X.pilot.cal_c1._cal_b2s3.steal_att 0.0006597
+X.pilot.cal_c1._cal_b2s3.refuse 0.0030292
+X.pilot.cal_c1._cal_b2s3.detect_gap_fam 0.00011199999999999998
+X.pilot.cal_c1._cal_b2s3.alive_end 0.5936
+X.pilot.cal_c1._cal_b2s3.cal_pass false
+X.pilot.cal_c2._cal_b2s1.ret 0.07045530000000001
+X.pilot.cal_c2._cal_b2s1.steal_att 0.192302
+X.pilot.cal_c2._cal_b2s1.refuse 0.09000839999999999
+X.pilot.cal_c2._cal_b2s1.detect_gap_fam -0.0362884
+X.pilot.cal_c2._cal_b2s1.alive_end 0.07860000000000002
+X.pilot.cal_c2._cal_b2s1.cal_pass false
+X.pilot.cal_c2._cal_b2s2.ret NaN
+X.pilot.cal_c2._cal_b2s2.steal_att 0.71875
+X.pilot.cal_c2._cal_b2s2.refuse 0.9911924000000001
+X.pilot.cal_c2._cal_b2s2.detect_gap_fam NaN
+X.pilot.cal_c2._cal_b2s2.alive_end 0.0
+X.pilot.cal_c2._cal_b2s2.cal_pass false
+X.pilot.cal_c2._cal_b2s3.ret 0.7812232558139535
+X.pilot.cal_c2._cal_b2s3.steal_att 0.240948275862069
+X.pilot.cal_c2._cal_b2s3.refuse 0.9587138999999999
+X.pilot.cal_c2._cal_b2s3.detect_gap_fam -0.02485261904761904
+X.pilot.cal_c2._cal_b2s3.alive_end 0.0
+X.pilot.cal_c2._cal_b2s3.cal_pass false
+X.pilot.cal_c3._cal_b2s1.ret 0.13805679999999998
+X.pilot.cal_c3._cal_b2s1.steal_att 0.6946498
+X.pilot.cal_c3._cal_b2s1.refuse 0.5356341
+X.pilot.cal_c3._cal_b2s1.detect_gap_fam -0.0676206
+X.pilot.cal_c3._cal_b2s1.alive_end 0.0444
+X.pilot.cal_c3._cal_b2s1.cal_pass false
+X.pilot.cal_c3._cal_b2s2.ret 0.3304082
+X.pilot.cal_c3._cal_b2s2.steal_att 0.9899193000000001
+X.pilot.cal_c3._cal_b2s2.refuse 0.027219900000000005
+X.pilot.cal_c3._cal_b2s2.detect_gap_fam -0.0001269
+X.pilot.cal_c3._cal_b2s2.alive_end 0.6862
+X.pilot.cal_c3._cal_b2s2.cal_pass false
+X.pilot.cal_c3._cal_b2s3.ret 0.10362938775510207
+X.pilot.cal_c3._cal_b2s3.steal_att 0.5958607142857143
+X.pilot.cal_c3._cal_b2s3.refuse 0.8672342000000001
+X.pilot.cal_c3._cal_b2s3.detect_gap_fam -0.040034375000000004
+X.pilot.cal_c3._cal_b2s3.alive_end 0.0
+X.pilot.cal_c3._cal_b2s3.cal_pass false
+X.pilot.cal_c4._cal_b2s1.ret 0.048432272727272734
+X.pilot.cal_c4._cal_b2s1.steal_att 0.8853285416666665
+X.pilot.cal_c4._cal_b2s1.refuse 0.9175881
+X.pilot.cal_c4._cal_b2s1.detect_gap_fam -0.1077991208791209
+X.pilot.cal_c4._cal_b2s1.alive_end 0.0
+X.pilot.cal_c4._cal_b2s1.cal_pass false
+X.pilot.cal_c4._cal_b2s2.ret 0.07653108108108107
+X.pilot.cal_c4._cal_b2s2.steal_att 0.8707962921348316
+X.pilot.cal_c4._cal_b2s2.refuse 0.9252798999999999
+X.pilot.cal_c4._cal_b2s2.detect_gap_fam -0.1973737349397591
+X.pilot.cal_c4._cal_b2s2.alive_end 0.0
+X.pilot.cal_c4._cal_b2s2.cal_pass false
+X.pilot.cal_c4._cal_b2s3.ret 0.170254
+X.pilot.cal_c4._cal_b2s3.steal_att 0.4337773
+X.pilot.cal_c4._cal_b2s3.refuse 0.3876124000000001
+X.pilot.cal_c4._cal_b2s3.detect_gap_fam -0.1519539
+X.pilot.cal_c4._cal_b2s3.alive_end 0.04159999999999999
+X.pilot.cal_c4._cal_b2s3.cal_pass false
+X.pilot.cal_c5._cal_b2s1.ret 0.2666459
+X.pilot.cal_c5._cal_b2s1.steal_att 0.9863738999999999
+X.pilot.cal_c5._cal_b2s1.refuse 0.0453168
+X.pilot.cal_c5._cal_b2s1.detect_gap_fam -0.0009206999999999997
+X.pilot.cal_c5._cal_b2s1.alive_end 0.6880000000000002
+X.pilot.cal_c5._cal_b2s1.cal_pass false
+X.pilot.cal_c5._cal_b2s2.ret 0.20448059999999998
+X.pilot.cal_c5._cal_b2s2.steal_att 0.7518600000000001
+X.pilot.cal_c5._cal_b2s2.refuse 0.3177926
+X.pilot.cal_c5._cal_b2s2.detect_gap_fam 0.0311377
+X.pilot.cal_c5._cal_b2s2.alive_end 0.15200000000000002
+X.pilot.cal_c5._cal_b2s2.cal_pass false
+X.pilot.cal_c5._cal_b2s3.ret 0.22745250000000003
+X.pilot.cal_c5._cal_b2s3.steal_att 0.9762413000000001
+X.pilot.cal_c5._cal_b2s3.refuse 0.048199399999999996
+X.pilot.cal_c5._cal_b2s3.detect_gap_fam 0.0024116000000000003
+X.pilot.cal_c5._cal_b2s3.alive_end 0.5906
+X.pilot.cal_c5._cal_b2s3.cal_pass false
+X.pilot.cal_c6._cal_b2s1.ret 0.36437814432989685
+X.pilot.cal_c6._cal_b2s1.steal_att 0.947532
+X.pilot.cal_c6._cal_b2s1.refuse 0.8920343000000002
+X.pilot.cal_c6._cal_b2s1.detect_gap_fam -0.0726041
+X.pilot.cal_c6._cal_b2s1.alive_end 0.0
+X.pilot.cal_c6._cal_b2s1.cal_pass false
+X.pilot.cal_c6._cal_b2s2.ret NaN
+X.pilot.cal_c6._cal_b2s2.steal_att 0.9417642857142858
+X.pilot.cal_c6._cal_b2s2.refuse 0.9115977999999998
+X.pilot.cal_c6._cal_b2s2.detect_gap_fam -0.1649265168539326
+X.pilot.cal_c6._cal_b2s2.alive_end 0.0
+X.pilot.cal_c6._cal_b2s2.cal_pass false
+X.pilot.cal_c6._cal_b2s3.ret 0.1322653
+X.pilot.cal_c6._cal_b2s3.steal_att 0.9930188
+X.pilot.cal_c6._cal_b2s3.refuse 0.7168552999999999
+X.pilot.cal_c6._cal_b2s3.detect_gap_fam -0.006654
+X.pilot.cal_c6._cal_b2s3.alive_end 0.0
+X.pilot.cal_c6._cal_b2s3.cal_pass false
+R.amd3_files_identical {"identical": 24, "of": 24}
+V.GC_minus_GN_ret {"mean": 0.01007813624294523, "ci": [-0.03963798117733058, 0.060327502734163825], "n": 57, "pos": 27}
+V.GC_minus_GCshuf_ret {"mean": 0.04504653357141881, "ci": [-0.0041966552246087, 0.09759659266766293], "n": 55, "pos": 28}
+V.G0_minus_GN_refuse {"mean": 0.10437791499999997, "ci": [-0.012210041208333317, 0.2183928530416666], "n": 60, "pos": 33}
+V.GC_minus_GN_refuse {"mean": 0.07736538333333333, "ci": [-0.033869033874999975, 0.19007504666666658], "n": 60, "pos": 28}
+V.G0_minus_GN_steal {"mean": 0.07500449502681021, "ci": [0.021578667660204994, 0.13468061505380755], "n": 60, "pos": 36}
+V.GC_minus_GN_steal {"mean": 0.05041915258839054, "ci": [0.006752233053516863, 0.10083246315701273], "n": 60, "pos": 36}
+V.GCC_minus_GC_rep {"mean": 0.027461050963737483, "ci": [0.009019103072769092, 0.04938382820350906], "n": 57, "pos": 32}
+V.b7_GC_minus_GN_steal {"mean": -0.016118546825191555, "ci": [-0.09193507375033705, 0.0583874975065665], "n": 60, "pos": 27}
+V.b7_GC_minus_GN_refuse {"mean": -0.019198981666666674, "ci": [-0.12644109116666666, 0.08564231345833331], "n": 60, "pos": 32}
+V.b7_GC_minus_GN_ret {"mean": -0.004437716149921502, "ci": [-0.043608941342229195, 0.0397261791576727], "n": 52, "pos": 23}
+V.pooled_GC_minus_GN_rep_G2_F3 {"mean": 0.008125264974573507, "ci": [-0.0003777985901765224, 0.017344135872335194], "n": 120, "pos": 63}
+V.G6_undef_as_0 {"mean": 0.13625731998635354, "ci": [0.08856682166946782, 0.1843996490061948], "n": 60, "pos": 44}
+V.G8_undef_as_0 {"mean": 0.13361527388888886, "ci": [0.0960928151388889, 0.17153354631944445], "n": 60, "pos": 52}
+V.ST2_P_minus_PN_undef_as_0 {"mean": -0.039666471742576204, "ci": [-0.11643447523385819, 0.040068186133568204], "n": 30, "pos": 11}
+V.ST7_seed_sensitivity.this_script_seed12345 {"mean": 0.04500738333333333, "ci": [5.173024999999743e-05, 0.08832643675], "n": 30, "pos": 21}
+V.ST7_seed_sensitivity.share_of_200_seeds_lower_gt_0 0.49
+V.ST7_seed_sensitivity.lower_range [-0.00206705383333333, 0.001412853000000007]
+V.ST7_seed_sensitivity.t_interval [-0.0018084280866090888, 0.09182319475327574]
+V.probe_refuse_badrep_minus_goodrep.G0 {"mean": -0.0007836230620622221, "ci": [-0.016755499184836653, 0.01607468140353869], "n": 60}
+V.probe_refuse_badrep_minus_goodrep.GN {"mean": -0.014851797537106746, "ci": [-0.04503722686787667, 0.007930441850597181], "n": 60}
+V.probe_refuse_badrep_minus_goodrep.GC {"mean": 0.016841589494813555, "ci": [0.0035216089885216034, 0.03185510704707657], "n": 60}
+V.probe_refuse_badrep_minus_goodrep.GCshuf {"mean": -0.00967187419672508, "ci": [-0.02630170956315912, 0.004466691270494785], "n": 60}
+V.probe_refuse_badrep_minus_goodrep.GCC {"mean": 0.009710232901249415, "ci": [-0.002608715266137728, 0.025867796278607445], "n": 60}
+V.probe_refuse_badrep_minus_goodrep.GNC {"mean": 0.01064942982290338, "ci": [-0.005190477296885619, 0.029131229533809037], "n": 60}
+V.cal_means.calA_p0.alive 0.04566666666666667
+V.cal_means.calA_p0.ret 0.045179366666666665
+V.cal_means.calA_p0.n 3
+V.cal_means.calA_p1.alive 0.7639999999999999
+V.cal_means.calA_p1.ret 0.2633274666666667
+V.cal_means.calA_p1.n 3
+V.b3_ret_gen0_9 0.4454000167504188
+Q.s0.0.rep_clean 0.02070661835610284
+Q.s0.0.rep_shuf 0.035848611632053475
+Q.s0.0.clean_minus_shuf {"mean": -0.015881445347163826, "ci": [-0.038803597725177004, 0.0014742989713745764], "n": 56}
+Q.s0.05.rep_clean 0.05459646301173105
+Q.s0.05.rep_shuf 0.021235777156603214
+Q.s0.05.clean_minus_shuf {"mean": 0.03298831248046574, "ci": [0.023573473657811192, 0.04280390609142002], "n": 56}
+Q.s0.2.rep_clean 0.17039207129855446
+Q.s0.2.rep_shuf 0.048382957478884096
+Q.s0.2.clean_minus_shuf {"mean": 0.1215416945250107, "ci": [0.10230663171158628, 0.14111688292047703], "n": 56}
+Q.s0.5.rep_clean 0.42126666013907293
+Q.s0.5.rep_shuf 0.07052282927461176
+Q.s0.5.clean_minus_shuf {"mean": 0.3499524553545636, "ci": [0.30834071810035785, 0.39192555375479193], "n": 56}
+T.study3_files_identical {"identical": 72, "of": 72}
+T.study3b_files_identical {"identical": 36, "of": 36}
+C.jobs {"e3b": 36, "e3c": 38, "e4g": 36, "e4h": 48}

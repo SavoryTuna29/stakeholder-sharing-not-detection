@@ -1,0 +1,61 @@
+21:42:19 start e4h_RG_b9g0 (cap 10, floor 14336 MB, pid 432962)
+21:42:32 start e4h_RGfix_b9g0 (cap 10, floor 14336 MB, pid 433049)
+21:42:45 start e4h_RN_b9g0 (cap 10, floor 14336 MB, pid 433129)
+21:42:58 start e4h_RG_b9g1 (cap 10, floor 14336 MB, pid 433202)
+21:43:11 start e4h_RGfix_b9g1 (cap 10, floor 14336 MB, pid 433291)
+21:43:21 done e4h_RG_b9g0 rc 0
+21:45:30 start e4h_RN_b9g1 (cap 10, floor 14336 MB, pid 434422)
+21:45:40 done e4h_RGfix_b9g0 rc 0
+21:45:40 done e4h_RGfix_b9g1 rc 0
+21:45:40 done e4h_RG_b9g1 rc 0
+21:45:41 done e4h_RN_b9g0 rc 0
+21:45:43 start e4h_RG_b9g2 (cap 10, floor 14336 MB, pid 434542)
+21:45:56 start e4h_RGfix_b9g2 (cap 4, floor 14336 MB, pid 434620)
+21:46:41 start e4h_RN_b9g2 (cap 12, floor 14336 MB, pid 434796)
+21:46:51 done e4h_RN_b9g1 rc 0
+21:46:54 start e4h_RG_b9g3 (cap 12, floor 14336 MB, pid 434868)
+21:47:04 done e4h_RG_b9g2 rc 0
+21:48:42 start e4h_RGfix_b9g3 (cap 12, floor 14336 MB, pid 435215)
+21:48:52 done e4h_RGfix_b9g2 rc 0
+21:48:52 done e4h_RG_b9g3 rc 0
+21:48:52 done e4h_RN_b9g2 rc 0
+21:48:55 start e4h_RN_b9g3 (cap 12, floor 14336 MB, pid 435316)
+21:49:07 start e4h_RG_b9g4 (cap 12, floor 14336 MB, pid 435391)
+21:49:52 start e4h_RGfix_b9g4 (cap 12, floor 14336 MB, pid 435542)
+21:50:02 done e4h_RGfix_b9g3 rc 0
+21:50:02 done e4h_RN_b9g3 rc 0
+21:50:05 start e4h_RN_b9g4 (cap 12, floor 14336 MB, pid 435624)
+21:50:15 done e4h_RG_b9g4 rc 0
+21:51:53 start e4h_RG_b9g5 (cap 12, floor 14336 MB, pid 435977)
+21:52:03 done e4h_RGfix_b9g4 rc 0
+21:52:03 done e4h_RN_b9g4 rc 0
+21:52:06 start e4h_RGfix_b9g5 (cap 12, floor 14336 MB, pid 436066)
+21:52:18 start e4h_RN_b9g5 (cap 12, floor 14336 MB, pid 436140)
+21:53:03 start e4h_RG_b9g6 (cap 12, floor 14336 MB, pid 436289)
+21:53:13 done e4h_RG_b9g5 rc 0
+21:53:16 start e4h_RGfix_b9g6 (cap 12, floor 14336 MB, pid 436366)
+21:53:26 done e4h_RGfix_b9g5 rc 0
+21:53:26 done e4h_RN_b9g5 rc 0
+21:53:29 start e4h_RN_b9g6 (cap 12, floor 14336 MB, pid 436475)
+21:55:17 start e4h_RG_b9g7 (cap 12, floor 14336 MB, pid 436813)
+21:55:27 done e4h_RGfix_b9g6 rc 0
+21:55:27 done e4h_RG_b9g6 rc 0
+21:55:27 done e4h_RN_b9g6 rc 0
+21:55:30 start e4h_RGfix_b9g7 (cap 12, floor 14336 MB, pid 436904)
+21:55:42 start e4h_RN_b9g7 (cap 12, floor 14336 MB, pid 436975)
+21:56:27 start e4h_RG_b9g8 (cap 12, floor 14336 MB, pid 437141)
+21:56:37 done e4h_RG_b9g7 rc 0
+21:56:40 start e4h_RGfix_b9g8 (cap 12, floor 14336 MB, pid 437250)
+21:56:50 done e4h_RGfix_b9g7 rc 0
+21:56:50 done e4h_RN_b9g7 rc 0
+21:56:53 start e4h_RN_b9g8 (cap 12, floor 14336 MB, pid 437340)
+21:58:41 start e4h_RG_b9g9 (cap 12, floor 14336 MB, pid 438412)
+21:58:51 done e4h_RGfix_b9g8 rc 0
+21:58:51 done e4h_RG_b9g8 rc 0
+21:58:51 done e4h_RN_b9g8 rc 0
+21:58:54 start e4h_RGfix_b9g9 (cap 12, floor 14336 MB, pid 438498)
+21:59:38 start e4h_RN_b9g9 (cap 12, floor 14336 MB, pid 438707)
+22:00:14 done e4h_RGfix_b9g9 rc 0
+22:00:14 done e4h_RG_b9g9 rc 0
+22:00:34 done e4h_RN_b9g9 rc 0
+22:00:34 queue runs/b9_queue.json finished

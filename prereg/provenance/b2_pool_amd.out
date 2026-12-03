@@ -1,0 +1,74 @@
+15:22:45 remote pool start: 36 jobs 
+15:22:46 start e1b_k0_b2e0 cpu on nucbox (free 10.6 GB) commit ddd80a89  threads=1
+15:23:38 done e1b_k0_b2e0 on nucbox 0.9 min
+15:24:19 start e1b_k4_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:25:11 done e1b_k4_b2e0 on nucbox 0.9 min
+15:25:52 start e1b_k8_b2e0 cpu on nucbox (free 10.4 GB) commit ddd80a89  threads=1
+15:26:54 done e1b_k8_b2e0 on nucbox 1.0 min
+15:27:24 start e1b_k16_b2e0 cpu on nucbox (free 10.4 GB) commit ddd80a89  threads=1
+15:28:16 done e1b_k16_b2e0 on nucbox 0.9 min
+15:28:58 start e1b_k32_b2e0 cpu on nucbox (free 10.4 GB) commit ddd80a89  threads=1
+15:29:50 done e1b_k32_b2e0 on nucbox 0.9 min
+15:30:31 start e1b_k64_b2e0 cpu on nucbox (free 10.4 GB) commit ddd80a89  threads=1
+15:31:22 done e1b_k64_b2e0 on nucbox 0.9 min
+15:32:03 start e1b_k128_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:32:55 done e1b_k128_b2e0 on nucbox 0.9 min
+15:33:36 start e1b_kinf_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:34:28 done e1b_kinf_b2e0 on nucbox 0.9 min
+15:35:09 start e1b_k64p1_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:36:01 done e1b_k64p1_b2e0 on nucbox 0.9 min
+15:36:42 start e1b_k64p25_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:37:34 done e1b_k64p25_b2e0 on nucbox 0.9 min
+15:38:15 start e1b_f16_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:39:47 done e1b_f16_b2e0 on nucbox 1.5 min
+15:39:47 start e1b_f64_b2e0 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:41:19 done e1b_f64_b2e0 on nucbox 1.5 min
+15:41:20 start e1b_k0_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:42:12 done e1b_k0_b2e1 on nucbox 0.9 min
+15:42:54 start e1b_k4_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:43:46 done e1b_k4_b2e1 on nucbox 0.9 min
+15:44:27 start e1b_k8_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:45:19 done e1b_k8_b2e1 on nucbox 0.9 min
+15:46:00 start e1b_k16_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:46:52 done e1b_k16_b2e1 on nucbox 0.9 min
+15:47:32 start e1b_k32_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:48:24 done e1b_k32_b2e1 on nucbox 0.9 min
+15:49:05 start e1b_k64_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:49:57 done e1b_k64_b2e1 on nucbox 0.9 min
+15:50:38 start e1b_k128_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:51:30 done e1b_k128_b2e1 on nucbox 0.9 min
+15:52:11 start e1b_kinf_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:53:03 done e1b_kinf_b2e1 on nucbox 0.9 min
+15:53:44 start e1b_k64p1_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:54:35 done e1b_k64p1_b2e1 on nucbox 0.9 min
+15:55:16 start e1b_k64p25_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:56:08 done e1b_k64p25_b2e1 on nucbox 0.9 min
+15:56:49 start e1b_f16_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:58:21 done e1b_f16_b2e1 on nucbox 1.5 min
+15:58:22 start e1b_f64_b2e1 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+15:59:55 done e1b_f64_b2e1 on nucbox 1.5 min
+15:59:56 start e1b_k0_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:00:48 done e1b_k0_b2e2 on nucbox 0.9 min
+16:01:28 start e1b_k4_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:02:20 done e1b_k4_b2e2 on nucbox 0.9 min
+16:03:01 start e1b_k8_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:03:53 done e1b_k8_b2e2 on nucbox 0.9 min
+16:04:34 start e1b_k16_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:05:29 done e1b_k16_b2e2 on nucbox 0.9 min
+16:06:10 start e1b_k32_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:07:12 done e1b_k32_b2e2 on nucbox 1.0 min
+16:07:42 start e1b_k64_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:08:34 done e1b_k64_b2e2 on nucbox 0.9 min
+16:09:15 start e1b_k128_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:10:07 done e1b_k128_b2e2 on nucbox 0.9 min
+16:10:48 start e1b_kinf_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:11:40 done e1b_kinf_b2e2 on nucbox 0.9 min
+16:12:21 start e1b_k64p1_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:13:13 done e1b_k64p1_b2e2 on nucbox 0.9 min
+16:13:53 start e1b_k64p25_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:14:45 done e1b_k64p25_b2e2 on nucbox 0.9 min
+16:15:26 start e1b_f16_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:16:58 done e1b_f16_b2e2 on nucbox 1.5 min
+16:16:59 start e1b_f64_b2e2 cpu on nucbox (free 10.5 GB) commit ddd80a89  threads=1
+16:18:31 done e1b_f64_b2e2 on nucbox 1.5 min
+16:18:41 ACCOUNT submitted 36 | completed 36 {'nucbox': 36} | failed 0 | missing 0

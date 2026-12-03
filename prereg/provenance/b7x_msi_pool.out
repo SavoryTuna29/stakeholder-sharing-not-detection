@@ -1,0 +1,38 @@
+22:28:11 remote pool start: 18 jobs 
+22:28:12 start e4h_GC_b7g0_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:29:43 start e4h_GCfix_b7g0_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:30:05 done e4h_GC_b7g0_msi on msi 1.9 min
+22:31:16 start e4h_GN_b7g0_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:31:48 done e4h_GCfix_b7g0_msi on msi 2.1 min
+22:32:49 start e4h_GC_b7g1_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:33:11 done e4h_GN_b7g0_msi on msi 1.9 min
+22:34:22 start e4h_GCfix_b7g1_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:34:44 done e4h_GC_b7g1_msi on msi 1.9 min
+22:35:55 start e4h_GN_b7g1_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:36:27 done e4h_GCfix_b7g1_msi on msi 2.1 min
+22:37:28 start e4h_GC_b7g2_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:37:50 done e4h_GN_b7g1_msi on msi 1.9 min
+22:39:01 start e4h_GCfix_b7g2_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:39:23 done e4h_GC_b7g2_msi on msi 1.9 min
+22:40:34 start e4h_GN_b7g2_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:41:06 done e4h_GCfix_b7g2_msi on msi 2.1 min
+22:42:07 start e4h_GC_b7g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:42:29 done e4h_GN_b7g2_msi on msi 1.9 min
+22:43:40 start e4h_GCfix_b7g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:44:02 done e4h_GC_b7g3_msi on msi 1.9 min
+22:45:13 start e4h_GN_b7g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:45:45 done e4h_GCfix_b7g3_msi on msi 2.1 min
+22:46:46 start e4h_GC_b7g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:47:08 done e4h_GN_b7g3_msi on msi 1.9 min
+22:48:19 start e4h_GCfix_b7g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:48:41 done e4h_GC_b7g4_msi on msi 1.9 min
+22:49:52 start e4h_GN_b7g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:50:24 done e4h_GCfix_b7g4_msi on msi 2.1 min
+22:51:24 start e4h_GC_b7g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:51:47 done e4h_GN_b7g4_msi on msi 1.9 min
+22:52:57 start e4h_GCfix_b7g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:53:20 done e4h_GC_b7g5_msi on msi 1.9 min
+22:54:30 start e4h_GN_b7g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:55:02 done e4h_GCfix_b7g5_msi on msi 2.1 min
+22:56:25 done e4h_GN_b7g5_msi on msi 1.9 min
+22:56:35 ACCOUNT submitted 18 | completed 18 {'msi': 18} | failed 0 | missing 0
