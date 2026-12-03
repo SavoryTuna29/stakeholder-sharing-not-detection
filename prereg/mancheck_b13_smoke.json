@@ -1,0 +1,256 @@
+{
+ "runs": {
+  "GCg_r1": [
+   "e4j_GCg_b13r1_GC?/_b4g*"
+  ],
+  "GCfixg_r1": [
+   "e4j_GCfixg_b13r1_GC?/_b4g*"
+  ],
+  "GCinert_r1": [
+   "e4j_GCinert_b13r1_GC?/_b4g*"
+  ],
+  "GCg_r2": [
+   "e4j_GCg_b13r2_GC?/_b4g*"
+  ],
+  "GCfixg_r2": [
+   "e4j_GCfixg_b13r2_GC?/_b4g*"
+  ],
+  "GCinert_r2": [
+   "e4j_GCinert_b13r2_GC?/_b4g*"
+  ],
+  "GCg_r3": [
+   "e4j_GCg_b13r3_GC?/_b4g*"
+  ],
+  "GCfixg_r3": [
+   "e4j_GCfixg_b13r3_GC?/_b4g*"
+  ],
+  "GCinert_r3": [
+   "e4j_GCinert_b13r3_GC?/_b4g*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "GCg_r1",
+    "GCfixg_r1",
+    "GCinert_r1"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg_r1",
+    "GCfixg_r1",
+    "GCinert_r1"
+   ],
+   "key": "SEED_SALT",
+   "value": "_r1"
+  },
+  {
+   "arms": [
+    "GCinert_r1"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg_r1",
+    "GCfixg_r1"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCfixg_r1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 3
+  },
+  {
+   "arms": [
+    "GCg_r1",
+    "GCinert_r1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "GCg_r2",
+    "GCfixg_r2",
+    "GCinert_r2"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg_r2",
+    "GCfixg_r2",
+    "GCinert_r2"
+   ],
+   "key": "SEED_SALT",
+   "value": "_r2"
+  },
+  {
+   "arms": [
+    "GCinert_r2"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg_r2",
+    "GCfixg_r2"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCfixg_r2"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 3
+  },
+  {
+   "arms": [
+    "GCg_r2",
+    "GCinert_r2"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "GCg_r3",
+    "GCfixg_r3",
+    "GCinert_r3"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg_r3",
+    "GCfixg_r3",
+    "GCinert_r3"
+   ],
+   "key": "SEED_SALT",
+   "value": "_r3"
+  },
+  {
+   "arms": [
+    "GCinert_r3"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg_r3",
+    "GCfixg_r3"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCfixg_r3"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 3
+  },
+  {
+   "arms": [
+    "GCg_r3",
+    "GCinert_r3"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  }
+ ],
+ "differ": [
+  [
+   "GCg_r1",
+   "GCinert_r1",
+   0.2
+  ],
+  [
+   "GCg_r1",
+   "GCfixg_r1"
+  ],
+  [
+   "GCg_r2",
+   "GCinert_r2",
+   0.2
+  ],
+  [
+   "GCg_r2",
+   "GCfixg_r2"
+  ],
+  [
+   "GCg_r3",
+   "GCinert_r3",
+   0.2
+  ],
+  [
+   "GCg_r3",
+   "GCfixg_r3"
+  ],
+  [
+   "GCg_r1",
+   "GCg_r2"
+  ],
+  [
+   "GCg_r2",
+   "GCg_r3"
+  ]
+ ],
+ "exempt_low_trigger": {
+  "col": "trig_frac",
+  "min_mean": 0.001
+ },
+ "arm_tokens": {
+  "GCg_r1": [
+   "GCg",
+   "b13r1"
+  ],
+  "GCfixg_r1": [
+   "GCfixg",
+   "b13r1"
+  ],
+  "GCinert_r1": [
+   "GCinert",
+   "b13r1"
+  ],
+  "GCg_r2": [
+   "GCg",
+   "b13r2"
+  ],
+  "GCfixg_r2": [
+   "GCfixg",
+   "b13r2"
+  ],
+  "GCinert_r2": [
+   "GCinert",
+   "b13r2"
+  ],
+  "GCg_r3": [
+   "GCg",
+   "b13r3"
+  ],
+  "GCfixg_r3": [
+   "GCfixg",
+   "b13r3"
+  ],
+  "GCinert_r3": [
+   "GCinert",
+   "b13r3"
+  ]
+ }
+}

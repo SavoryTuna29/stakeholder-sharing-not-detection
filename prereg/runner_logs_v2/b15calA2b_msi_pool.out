@@ -1,0 +1,7 @@
+03:03:39 remote pool start: 2 jobs 
+03:03:41 checkout sync msi ede530bb want ede530bb OK
+03:03:41 start e4l_cal_A2p20s05_0 cpu on msi (free 11.1 GB) commit ede530bb  threads=1
+03:04:33 done e4l_cal_A2p20s05_0 on msi 0.9 min
+03:05:13 start e4l_cal_A2p20s10_0 cpu on msi (free 11.1 GB) commit ede530bb  threads=1
+03:06:05 done e4l_cal_A2p20s10_0 on msi 0.9 min
+03:06:15 ACCOUNT submitted 2 | completed 2 {'msi': 2} | failed 0 | missing 0

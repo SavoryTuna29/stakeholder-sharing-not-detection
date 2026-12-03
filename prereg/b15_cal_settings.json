@@ -1,0 +1,42 @@
+{
+ "p10s05d00": [
+  "PARA_N=10",
+  "PARA_STEAL=0.5",
+  "PARA_SEND=0.0"
+ ],
+ "p10s05d06": [
+  "PARA_N=10",
+  "PARA_STEAL=0.5",
+  "PARA_SEND=0.6"
+ ],
+ "p10s20d00": [
+  "PARA_N=10",
+  "PARA_STEAL=2.0",
+  "PARA_SEND=0.0"
+ ],
+ "p10s20d06": [
+  "PARA_N=10",
+  "PARA_STEAL=2.0",
+  "PARA_SEND=0.6"
+ ],
+ "p20s05d00": [
+  "PARA_N=20",
+  "PARA_STEAL=0.5",
+  "PARA_SEND=0.0"
+ ],
+ "p20s05d06": [
+  "PARA_N=20",
+  "PARA_STEAL=0.5",
+  "PARA_SEND=0.6"
+ ],
+ "p20s20d00": [
+  "PARA_N=20",
+  "PARA_STEAL=2.0",
+  "PARA_SEND=0.0"
+ ],
+ "p20s20d06": [
+  "PARA_N=20",
+  "PARA_STEAL=2.0",
+  "PARA_SEND=0.6"
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "runs": {
+  "GCown_k1": [
+   "e4k_GCown_b14k1_GC?/_b*"
+  ],
+  "GCinert_k1": [
+   "e4k_GCinert_b14k1_GC?/_b*"
+  ],
+  "GCown_k2": [
+   "e4k_GCown_b14k2_GC?/_b*"
+  ],
+  "GCinert_k2": [
+   "e4k_GCinert_b14k2_GC?/_b*"
+  ],
+  "GCown_k3": [
+   "e4k_GCown_b14k3_GC?/_b*"
+  ],
+  "GCinert_k3": [
+   "e4k_GCinert_b14k3_GC?/_b*"
+  ],
+  "RGown_k1": [
+   "e4k_RGown_b14k1_RG?/_b*"
+  ],
+  "RGinert_k1": [
+   "e4k_RGinert_b14k1_RG?/_b*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "GCown_k1",
+    "GCinert_k1"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k1",
+    "GCinert_k1"
+   ],
+   "key": "GR_TRIG",
+   "value": 1
+  },
+  {
+   "arms": [
+    "GCown_k1",
+    "GCinert_k1"
+   ],
+   "key": "SEED_SALT",
+   "value": "_k1"
+  },
+  {
+   "arms": [
+    "GCown_k1",
+    "GCinert_k1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "GCinert_k1"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k1"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCown_k1",
+    "GCinert_k1"
+   ],
+   "key": "PERSIST",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k2",
+    "GCinert_k2"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k2",
+    "GCinert_k2"
+   ],
+   "key": "GR_TRIG",
+   "value": 1
+  },
+  {
+   "arms": [
+    "GCown_k2",
+    "GCinert_k2"
+   ],
+   "key": "SEED_SALT",
+   "value": "_k2"
+  },
+  {
+   "arms": [
+    "GCown_k2",
+    "GCinert_k2"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "GCinert_k2"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k2"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCown_k2",
+    "GCinert_k2"
+   ],
+   "key": "PERSIST",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k3",
+    "GCinert_k3"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k3",
+    "GCinert_k3"
+   ],
+   "key": "GR_TRIG",
+   "value": 1
+  },
+  {
+   "arms": [
+    "GCown_k3",
+    "GCinert_k3"
+   ],
+   "key": "SEED_SALT",
+   "value": "_k3"
+  },
+  {
+   "arms": [
+    "GCown_k3",
+    "GCinert_k3"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "GCinert_k3"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCown_k3"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCown_k3",
+    "GCinert_k3"
+   ],
+   "key": "PERSIST",
+   "value": true
+  },
+  {
+   "arms": [
+    "RGown_k1",
+    "RGinert_k1"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "RGown_k1",
+    "RGinert_k1"
+   ],
+   "key": "GR_TRIG",
+   "value": 1
+  },
+  {
+   "arms": [
+    "RGown_k1",
+    "RGinert_k1"
+   ],
+   "key": "SEED_SALT",
+   "value": "_k1"
+  },
+  {
+   "arms": [
+    "RGown_k1",
+    "RGinert_k1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "RGinert_k1"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "RGown_k1"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "RGown_k1",
+    "RGinert_k1"
+   ],
+   "key": "PERSIST",
+   "value": false
+  }
+ ],
+ "differ": [
+  [
+   "GCown_k1",
+   "GCinert_k1",
+   0.2
+  ],
+  [
+   "GCown_k2",
+   "GCinert_k2",
+   0.2
+  ],
+  [
+   "GCown_k3",
+   "GCinert_k3",
+   0.2
+  ],
+  [
+   "RGown_k1",
+   "RGinert_k1",
+   0.2
+  ],
+  [
+   "GCown_k1",
+   "GCown_k2"
+  ],
+  [
+   "GCown_k2",
+   "GCown_k3"
+  ]
+ ],
+ "arm_tokens": {
+  "GCown_k1": [
+   "GCown",
+   "b14k1"
+  ],
+  "GCinert_k1": [
+   "GCinert",
+   "b14k1"
+  ],
+  "GCown_k2": [
+   "GCown",
+   "b14k2"
+  ],
+  "GCinert_k2": [
+   "GCinert",
+   "b14k2"
+  ],
+  "GCown_k3": [
+   "GCown",
+   "b14k3"
+  ],
+  "GCinert_k3": [
+   "GCinert",
+   "b14k3"
+  ],
+  "RGown_k1": [
+   "RGown",
+   "b14k1"
+  ],
+  "RGinert_k1": [
+   "RGinert",
+   "b14k1"
+  ]
+ },
+ "exempt_low_trigger": {
+  "col": "trig_frac",
+  "min_mean": 0.001
+ }
+}

@@ -1,0 +1,7 @@
+4e81b4ca04572f35d84f9335c3fa16447a34e96be1a073fb4aaabb2a0882f6c2  e4g_sim.py
+b68f4dee0c3d45048a96942ad729c5740d5172d974596dd77f4ab3d558be88da  b4_score.py
+10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a  readout_guard.py
+f03969f0e6de5445a48d8ed13fa76117605f55d5a9fae45fad346633591bf093  test_e4g.py
+4c58bafcd547e2de0d3003a34b57acf011bab1c35311b0f33523b807a91b3a63  runs/b4_queue.json
+a367ebcec15f84396cb5a48248d4d730393456c352da0cadfbc495e9457f5e1f  designs/b4_gossip.md
+# code commit 176567b; frozen 2026-12-02 7:25 pm, before any batch 4 run (pilot seeds _b4cal excluded)

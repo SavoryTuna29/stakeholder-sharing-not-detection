@@ -1,0 +1,422 @@
+[
+{
+"out": "e4m_P_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1"
+]
+},
+{
+"out": "e4m_PI_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e4m_Pcost_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_NOCOST=1"
+]
+},
+{
+"out": "e4m_Pcap_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_NOCAP=1"
+]
+},
+{
+"out": "e4m_PN_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1"
+]
+},
+{
+"out": "e4m_Pns_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NOSTEAL=1"
+]
+},
+{
+"out": "e4m_PIns_b17s0",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s00,_b17s01,_b17s02,_b17s03,_b17s04,_b17s05,_b17s06,_b17s07,_b17s08,_b17s09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_FREE=1",
+"NOSTEAL=1"
+]
+},
+{
+"out": "e4m_P_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1"
+]
+},
+{
+"out": "e4m_PI_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e4m_Pcost_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_NOCOST=1"
+]
+},
+{
+"out": "e4m_Pcap_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_NOCAP=1"
+]
+},
+{
+"out": "e4m_PN_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1"
+]
+},
+{
+"out": "e4m_Pns_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NOSTEAL=1"
+]
+},
+{
+"out": "e4m_PIns_b17s1",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s10,_b17s11,_b17s12,_b17s13,_b17s14,_b17s15,_b17s16,_b17s17,_b17s18,_b17s19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_FREE=1",
+"NOSTEAL=1"
+]
+},
+{
+"out": "e4m_P_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1"
+]
+},
+{
+"out": "e4m_PI_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e4m_Pcost_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_NOCOST=1"
+]
+},
+{
+"out": "e4m_Pcap_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_NOCAP=1"
+]
+},
+{
+"out": "e4m_PN_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1"
+]
+},
+{
+"out": "e4m_Pns_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NOSTEAL=1"
+]
+},
+{
+"out": "e4m_PIns_b17s2",
+"script": "e4m_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b17s20,_b17s21,_b17s22,_b17s23,_b17s24,_b17s25,_b17s26,_b17s27,_b17s28,_b17s29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"INV_FREE=1",
+"NOSTEAL=1"
+]
+}
+]

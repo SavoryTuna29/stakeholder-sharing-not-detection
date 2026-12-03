@@ -1,0 +1,13 @@
+23:20:37 start b11own_GC_s0.05 (cap 12, floor 8192 MB, pid 458938)
+23:20:51 start b11own_GC_s0.2 (cap 12, floor 8192 MB, pid 459037)
+23:21:05 start b11own_GC_s0.5 (cap 12, floor 8192 MB, pid 459113)
+23:21:19 start b11own_RG_s0.05 (cap 12, floor 8192 MB, pid 459192)
+23:21:29 done b11own_GC_s0.05 rc 0
+23:21:33 start b11own_RG_s0.2 (cap 12, floor 8192 MB, pid 459293)
+23:21:43 done b11own_GC_s0.2 rc 0
+23:21:46 start b11own_RG_s0.5 (cap 12, floor 8192 MB, pid 459371)
+23:21:56 done b11own_GC_s0.5 rc 0
+23:23:02 done b11own_RG_s0.5 rc 0
+23:23:02 done b11own_RG_s0.2 rc 0
+23:23:02 done b11own_RG_s0.05 rc 0
+23:23:02 queue runs/b11own_queue.json finished

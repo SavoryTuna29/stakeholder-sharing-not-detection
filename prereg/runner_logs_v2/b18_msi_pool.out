@@ -1,0 +1,86 @@
+03:47:22 remote pool start: 40 jobs 
+03:47:23 start e4n_Bon_b18u1_0 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:48:15 done e4n_Bon_b18u1_0 on msi 0.9 min
+03:48:59 checkout sync msi adb9699b want adb9699b OK
+03:48:59 start e4n_Bfix_b18u1_0 cpu on msi (free 11.1 GB) commit adb9699b  threads=1
+03:49:51 done e4n_Bfix_b18u1_0 on msi 0.9 min
+03:50:32 start e4n_Boff_b18u1_0 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+03:51:23 done e4n_Boff_b18u1_0 on msi 0.9 min
+03:52:04 start e4n_Bfrz_b18u1_0 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+03:52:56 done e4n_Bfrz_b18u1_0 on msi 0.9 min
+03:53:36 start e4n_Bon_b18u1_1 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+03:54:28 done e4n_Bon_b18u1_1 on msi 0.9 min
+03:55:09 start e4n_Bfix_b18u1_1 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+03:56:00 done e4n_Bfix_b18u1_1 on msi 0.9 min
+03:56:42 start e4n_Boff_b18u1_1 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+03:57:34 done e4n_Boff_b18u1_1 on msi 0.9 min
+03:58:15 start e4n_Bfrz_b18u1_1 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+03:59:06 done e4n_Bfrz_b18u1_1 on msi 0.9 min
+03:59:47 start e4n_Bon_b18u1_2 cpu on msi (free 11.0 GB) commit adb9699b  threads=1
+04:00:39 done e4n_Bon_b18u1_2 on msi 0.9 min
+04:01:21 checkout sync msi c1276844 want c1276844 OK
+04:01:21 start e4n_Bfix_b18u1_2 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:02:18 done e4n_Bfix_b18u1_2 on msi 0.9 min
+04:02:58 start e4n_Boff_b18u1_2 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:03:50 done e4n_Boff_b18u1_2 on msi 0.9 min
+04:04:31 start e4n_Bfrz_b18u1_2 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:05:23 done e4n_Bfrz_b18u1_2 on msi 0.9 min
+04:06:04 start e4n_Bon_b18u1_3 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:06:56 done e4n_Bon_b18u1_3 on msi 0.9 min
+04:07:37 start e4n_Bfix_b18u1_3 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:08:29 done e4n_Bfix_b18u1_3 on msi 0.9 min
+04:09:09 start e4n_Boff_b18u1_3 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:10:02 done e4n_Boff_b18u1_3 on msi 0.9 min
+04:10:43 start e4n_Bfrz_b18u1_3 cpu on msi (free 11.0 GB) commit c1276844  threads=1
+04:11:36 done e4n_Bfrz_b18u1_3 on msi 0.9 min
+04:12:18 checkout sync msi 291cfbf6 want 291cfbf6 OK
+04:12:18 start e4n_Bon_b18u1_4 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:13:10 done e4n_Bon_b18u1_4 on msi 0.9 min
+04:13:50 start e4n_Bfix_b18u1_4 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:14:42 done e4n_Bfix_b18u1_4 on msi 0.9 min
+04:15:23 start e4n_Boff_b18u1_4 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:16:14 done e4n_Boff_b18u1_4 on msi 0.9 min
+04:16:55 start e4n_Bfrz_b18u1_4 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:17:47 done e4n_Bfrz_b18u1_4 on msi 0.9 min
+04:18:27 start e4n_Bon_b18u2_0 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:19:19 done e4n_Bon_b18u2_0 on msi 0.9 min
+04:20:00 start e4n_Bfix_b18u2_0 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:20:51 done e4n_Bfix_b18u2_0 on msi 0.9 min
+04:21:32 start e4n_Boff_b18u2_0 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:22:24 done e4n_Boff_b18u2_0 on msi 0.9 min
+04:23:05 start e4n_Bfrz_b18u2_0 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:23:56 done e4n_Bfrz_b18u2_0 on msi 0.9 min
+04:24:37 start e4n_Bon_b18u2_1 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:25:29 done e4n_Bon_b18u2_1 on msi 0.9 min
+04:26:10 start e4n_Bfix_b18u2_1 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:27:01 done e4n_Bfix_b18u2_1 on msi 0.9 min
+04:27:42 start e4n_Boff_b18u2_1 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:28:34 done e4n_Boff_b18u2_1 on msi 0.9 min
+04:29:15 start e4n_Bfrz_b18u2_1 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:30:06 done e4n_Bfrz_b18u2_1 on msi 0.9 min
+04:30:47 start e4n_Bon_b18u2_2 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:31:38 done e4n_Bon_b18u2_2 on msi 0.9 min
+04:32:19 start e4n_Bfix_b18u2_2 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:33:11 done e4n_Bfix_b18u2_2 on msi 0.9 min
+04:33:52 start e4n_Boff_b18u2_2 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:34:43 done e4n_Boff_b18u2_2 on msi 0.9 min
+04:35:24 start e4n_Bfrz_b18u2_2 cpu on msi (free 11.0 GB) commit 291cfbf6  threads=1
+04:36:17 done e4n_Bfrz_b18u2_2 on msi 0.9 min
+04:36:59 checkout sync msi 10d542dd want 10d542dd OK
+04:36:59 start e4n_Bon_b18u2_3 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:37:51 done e4n_Bon_b18u2_3 on msi 0.9 min
+04:38:32 start e4n_Bfix_b18u2_3 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:39:23 done e4n_Bfix_b18u2_3 on msi 0.9 min
+04:40:04 start e4n_Boff_b18u2_3 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:40:56 done e4n_Boff_b18u2_3 on msi 0.9 min
+04:41:37 start e4n_Bfrz_b18u2_3 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:42:28 done e4n_Bfrz_b18u2_3 on msi 0.9 min
+04:43:09 start e4n_Bon_b18u2_4 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:44:01 done e4n_Bon_b18u2_4 on msi 0.9 min
+04:44:42 start e4n_Bfix_b18u2_4 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:45:33 done e4n_Bfix_b18u2_4 on msi 0.9 min
+04:46:14 start e4n_Boff_b18u2_4 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:47:06 done e4n_Boff_b18u2_4 on msi 0.9 min
+04:47:46 start e4n_Bfrz_b18u2_4 cpu on msi (free 11.0 GB) commit 10d542dd  threads=1
+04:48:38 done e4n_Bfrz_b18u2_4 on msi 0.9 min
+04:48:48 ACCOUNT submitted 40 | completed 40 {'msi': 40} | failed 0 | missing 0

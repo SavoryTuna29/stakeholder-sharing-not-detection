@@ -1,0 +1,266 @@
+{
+ "runs": {
+  "Bon_u1": [
+   "e4n_Bon_b18u1_?/_b4g*"
+  ],
+  "Bfix_u1": [
+   "e4n_Bfix_b18u1_?/_b4g*"
+  ],
+  "Boff_u1": [
+   "e4n_Boff_b18u1_?/_b4g*"
+  ],
+  "Bfrz_u1": [
+   "e4n_Bfrz_b18u1_?/_b4g*"
+  ],
+  "Bon_u2": [
+   "e4n_Bon_b18u2_?/_b4g*"
+  ],
+  "Bfix_u2": [
+   "e4n_Bfix_b18u2_?/_b4g*"
+  ],
+  "Boff_u2": [
+   "e4n_Boff_b18u2_?/_b4g*"
+  ],
+  "Bfrz_u2": [
+   "e4n_Bfrz_b18u2_?/_b4g*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfix_u1",
+    "Boff_u1",
+    "Bfrz_u1"
+   ],
+   "key": "PARA_N",
+   "value": 10
+  },
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfix_u1",
+    "Boff_u1",
+    "Bfrz_u1"
+   ],
+   "key": "PARA_STEAL",
+   "value": 1.0
+  },
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfix_u1",
+    "Boff_u1",
+    "Bfrz_u1"
+   ],
+   "key": "PARA_SEND",
+   "value": 0.0
+  },
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfix_u1",
+    "Boff_u1",
+    "Bfrz_u1"
+   ],
+   "key": "SEED_SALT",
+   "value": "_u1"
+  },
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfix_u1",
+    "Boff_u1",
+    "Bfrz_u1"
+   ],
+   "key": "PERSIST",
+   "value": true
+  },
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfrz_u1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "Bfix_u1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 3
+  },
+  {
+   "arms": [
+    "Boff_u1"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 1
+  },
+  {
+   "arms": [
+    "Bfrz_u1"
+   ],
+   "key": "FREEZE_G",
+   "value": true
+  },
+  {
+   "arms": [
+    "Bon_u1",
+    "Bfix_u1",
+    "Boff_u1"
+   ],
+   "key": "FREEZE_G",
+   "value": false
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfix_u2",
+    "Boff_u2",
+    "Bfrz_u2"
+   ],
+   "key": "PARA_N",
+   "value": 10
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfix_u2",
+    "Boff_u2",
+    "Bfrz_u2"
+   ],
+   "key": "PARA_STEAL",
+   "value": 1.0
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfix_u2",
+    "Boff_u2",
+    "Bfrz_u2"
+   ],
+   "key": "PARA_SEND",
+   "value": 0.0
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfix_u2",
+    "Boff_u2",
+    "Bfrz_u2"
+   ],
+   "key": "SEED_SALT",
+   "value": "_u2"
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfix_u2",
+    "Boff_u2",
+    "Bfrz_u2"
+   ],
+   "key": "PERSIST",
+   "value": true
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfrz_u2"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  },
+  {
+   "arms": [
+    "Bfix_u2"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 3
+  },
+  {
+   "arms": [
+    "Boff_u2"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 1
+  },
+  {
+   "arms": [
+    "Bfrz_u2"
+   ],
+   "key": "FREEZE_G",
+   "value": true
+  },
+  {
+   "arms": [
+    "Bon_u2",
+    "Bfix_u2",
+    "Boff_u2"
+   ],
+   "key": "FREEZE_G",
+   "value": false
+  }
+ ],
+ "differ": [
+  [
+   "Bon_u1",
+   "Bfrz_u1"
+  ],
+  [
+   "Bon_u1",
+   "Bfix_u1",
+   0.02
+  ],
+  [
+   "Bon_u1",
+   "Boff_u1",
+   0.02
+  ],
+  [
+   "Bon_u2",
+   "Bfrz_u2"
+  ],
+  [
+   "Bon_u2",
+   "Bfix_u2",
+   0.02
+  ],
+  [
+   "Bon_u2",
+   "Boff_u2",
+   0.02
+  ],
+  [
+   "Bon_u1",
+   "Bon_u2"
+  ]
+ ],
+ "arm_tokens": {
+  "Bon_u1": [
+   "e4n_Bon_b18u1_"
+  ],
+  "Bfix_u1": [
+   "e4n_Bfix_b18u1_"
+  ],
+  "Boff_u1": [
+   "e4n_Boff_b18u1_"
+  ],
+  "Bfrz_u1": [
+   "e4n_Bfrz_b18u1_"
+  ],
+  "Bon_u2": [
+   "e4n_Bon_b18u2_"
+  ],
+  "Bfix_u2": [
+   "e4n_Bfix_b18u2_"
+  ],
+  "Boff_u2": [
+   "e4n_Boff_b18u2_"
+  ],
+  "Bfrz_u2": [
+   "e4n_Bfrz_b18u2_"
+  ]
+ }
+}

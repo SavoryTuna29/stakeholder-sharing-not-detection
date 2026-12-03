@@ -1,0 +1,92 @@
+{
+ "runs": {
+  "GCg": [
+   "e4i_GCg_b12GC?/_b*"
+  ],
+  "GCfixg": [
+   "e4i_GCfixg_b12GC?/_b*"
+  ],
+  "GCinert": [
+   "e4i_GCinert_b12GC?/_b*"
+  ],
+  "RGg": [
+   "e4i_RGg_b12RG?/_b*"
+  ],
+  "RGfixg": [
+   "e4i_RGfixg_b12RG?/_b*"
+  ],
+  "RGinert": [
+   "e4i_RGinert_b12RG?/_b*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "GCg",
+    "GCfixg",
+    "GCinert",
+    "RGg",
+    "RGfixg",
+    "RGinert"
+   ],
+   "key": "GR_GENE",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCinert",
+    "RGinert"
+   ],
+   "key": "GR_INERT",
+   "value": true
+  },
+  {
+   "arms": [
+    "GCg",
+    "GCfixg",
+    "RGg",
+    "RGfixg"
+   ],
+   "key": "GR_INERT",
+   "value": false
+  },
+  {
+   "arms": [
+    "GCfixg",
+    "RGfixg"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 3
+  },
+  {
+   "arms": [
+    "GCg",
+    "GCinert",
+    "RGg",
+    "RGinert"
+   ],
+   "key": "GOSSIP_MODE",
+   "value": 0
+  }
+ ],
+ "differ": [
+  [
+   "GCg",
+   "GCinert",
+   0.02
+  ],
+  [
+   "GCg",
+   "GCfixg",
+   0.02
+  ],
+  [
+   "RGg",
+   "RGinert"
+  ],
+  [
+   "RGg",
+   "RGfixg"
+  ]
+ ]
+}

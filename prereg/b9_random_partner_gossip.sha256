@@ -1,0 +1,6 @@
+b20cf5bca1f29edc804ea30ceee86794b7ef6f437b739179f8b41486bbdf5d2e  designs/b9_random_partner_gossip.md
+16549e2eb3ede9f8ac973474aef3d3e110b92515cc41883901f90e7978bf0c49  b9_score.py
+10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a  readout_guard.py
+23ada10731f7d2da391b4accb2067ad67be317bab74958b24973b8531046dc2a  e4h_sim.py
+3c72d5886d055d43ebc2005b2912a48cdf6234cce97d59a984a8c16b4b5ff2fc  runs/b9_queue.json
+# code commit 9bd4140; frozen by the commit that adds this file, before any b9 run (date at hashing: 21:39:38)

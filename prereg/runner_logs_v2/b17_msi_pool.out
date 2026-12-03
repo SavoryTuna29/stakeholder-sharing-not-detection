@@ -1,0 +1,46 @@
+03:11:57 remote pool start: 21 jobs 
+03:11:59 checkout sync msi 78d66214 want 78d66214 OK
+03:11:59 start e4m_P_b17s0 cpu on msi (free 11.1 GB) commit 78d66214  threads=1
+03:13:30 start e4m_PI_b17s0 cpu on msi (free 11.0 GB) commit 78d66214  threads=1
+03:13:58 done e4m_P_b17s0 on msi 2.0 min
+03:15:09 start e4m_Pcost_b17s0 cpu on msi (free 11.0 GB) commit 78d66214  threads=1
+03:15:27 done e4m_PI_b17s0 on msi 2.0 min
+03:16:50 checkout sync msi 39f41fb6 want 39f41fb6 OK
+03:16:50 start e4m_Pcap_b17s0 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:17:08 done e4m_Pcost_b17s0 on msi 2.0 min
+03:18:29 start e4m_PN_b17s0 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:18:58 done e4m_Pcap_b17s0 on msi 2.1 min
+03:20:08 start e4m_Pns_b17s0 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:21:17 done e4m_PN_b17s0 on msi 2.8 min
+03:21:47 start e4m_PIns_b17s0 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:22:06 done e4m_Pns_b17s0 on msi 2.0 min
+03:23:27 start e4m_P_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:23:45 done e4m_PIns_b17s0 on msi 2.0 min
+03:25:06 start e4m_PI_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:25:24 done e4m_P_b17s1 on msi 2.0 min
+03:26:45 start e4m_Pcost_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:27:03 done e4m_PI_b17s1 on msi 2.0 min
+03:28:24 start e4m_Pcap_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:28:43 done e4m_Pcost_b17s1 on msi 2.0 min
+03:30:03 start e4m_PN_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:30:22 done e4m_Pcap_b17s1 on msi 2.0 min
+03:31:42 start e4m_Pns_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:32:41 done e4m_PN_b17s1 on msi 2.6 min
+03:33:21 start e4m_PIns_b17s1 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:33:40 done e4m_Pns_b17s1 on msi 2.0 min
+03:35:01 start e4m_P_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:35:19 done e4m_PIns_b17s1 on msi 2.0 min
+03:36:40 start e4m_PI_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:36:59 done e4m_P_b17s2 on msi 2.0 min
+03:38:19 start e4m_Pcost_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:38:38 done e4m_PI_b17s2 on msi 2.0 min
+03:39:59 start e4m_Pcap_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:40:17 done e4m_Pcost_b17s2 on msi 2.0 min
+03:41:38 start e4m_PN_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:41:56 done e4m_Pcap_b17s2 on msi 2.0 min
+03:43:17 start e4m_Pns_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:44:16 done e4m_PN_b17s2 on msi 2.6 min
+03:44:56 start e4m_PIns_b17s2 cpu on msi (free 11.0 GB) commit 39f41fb6  threads=1
+03:45:15 done e4m_Pns_b17s2 on msi 2.0 min
+03:46:54 done e4m_PIns_b17s2 on msi 2.0 min
+03:47:04 ACCOUNT submitted 21 | completed 21 {'msi': 21} | failed 0 | missing 0

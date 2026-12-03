@@ -1,0 +1,81 @@
+21:31:23 remote pool start: 36 jobs 
+21:31:26 checkout sync msi 9f8d8c0a want 9f8d8c0a OK
+21:31:26 start e4g_G0_b4g0_msi cpu on msi (free 11.0 GB) commit 9f8d8c0a  threads=1
+21:32:59 checkout sync msi c68f270d want c68f270d OK
+21:32:59 start e4g_GN_b4g0_msi cpu on msi (free 11.0 GB) commit c68f270d  threads=1
+21:33:21 done e4g_G0_b4g0_msi on msi 1.9 min
+21:34:31 start e4g_GC_b4g0_msi cpu on msi (free 11.0 GB) commit c68f270d  threads=1
+21:34:53 done e4g_GN_b4g0_msi on msi 1.9 min
+21:36:05 checkout sync msi 51aa90f9 want 51aa90f9 OK
+21:36:05 start e4g_GCshuf_b4g0_msi cpu on msi (free 10.9 GB) commit 51aa90f9  threads=1
+21:36:27 done e4g_GC_b4g0_msi on msi 1.9 min
+21:37:38 start e4g_GCC_b4g0_msi cpu on msi (free 10.9 GB) commit 51aa90f9  threads=1
+21:38:10 done e4g_GCshuf_b4g0_msi on msi 2.1 min
+21:39:10 start e4g_GNC_b4g0_msi cpu on msi (free 10.9 GB) commit 51aa90f9  threads=1
+21:39:32 done e4g_GCC_b4g0_msi on msi 1.9 min
+21:40:45 checkout sync msi 2dc4edbf want 2dc4edbf OK
+21:40:45 start e4g_G0_b4g1_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:41:06 done e4g_GNC_b4g0_msi on msi 1.9 min
+21:42:17 start e4g_GN_b4g1_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:42:39 done e4g_G0_b4g1_msi on msi 1.9 min
+21:43:50 start e4g_GC_b4g1_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:44:11 done e4g_GN_b4g1_msi on msi 1.9 min
+21:45:22 start e4g_GCshuf_b4g1_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:45:44 done e4g_GC_b4g1_msi on msi 1.9 min
+21:46:55 start e4g_GCC_b4g1_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:47:37 done e4g_GCshuf_b4g1_msi on msi 2.2 min
+21:48:27 start e4g_GNC_b4g1_msi cpu on msi (free 11.0 GB) commit 2dc4edbf  threads=1
+21:48:49 done e4g_GCC_b4g1_msi on msi 1.9 min
+21:50:00 start e4g_G0_b4g2_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:50:22 done e4g_GNC_b4g1_msi on msi 1.9 min
+21:51:32 start e4g_GN_b4g2_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:51:54 done e4g_G0_b4g2_msi on msi 1.9 min
+21:53:05 start e4g_GC_b4g2_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:53:27 done e4g_GN_b4g2_msi on msi 1.9 min
+21:54:37 start e4g_GCshuf_b4g2_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:54:59 done e4g_GC_b4g2_msi on msi 1.9 min
+21:56:10 start e4g_GCC_b4g2_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:56:42 done e4g_GCshuf_b4g2_msi on msi 2.1 min
+21:57:42 start e4g_GNC_b4g2_msi cpu on msi (free 10.9 GB) commit 2dc4edbf  threads=1
+21:58:04 done e4g_GCC_b4g2_msi on msi 1.9 min
+21:59:17 checkout sync msi 4049abfc want 4049abfc OK
+21:59:17 start e4g_G0_b4g3_msi cpu on msi (free 10.9 GB) commit 4049abfc  threads=1
+21:59:38 done e4g_GNC_b4g2_msi on msi 1.9 min
+22:00:51 checkout sync msi e09578c9 want e09578c9 OK
+22:00:51 start e4g_GN_b4g3_msi cpu on msi (free 10.9 GB) commit e09578c9  threads=1
+22:01:13 done e4g_G0_b4g3_msi on msi 1.9 min
+22:02:25 checkout sync msi 1033af04 want 1033af04 OK
+22:02:25 start e4g_GC_b4g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:02:47 done e4g_GN_b4g3_msi on msi 1.9 min
+22:03:57 start e4g_GCshuf_b4g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:04:19 done e4g_GC_b4g3_msi on msi 1.9 min
+22:05:30 start e4g_GCC_b4g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:06:02 done e4g_GCshuf_b4g3_msi on msi 2.1 min
+22:07:03 start e4g_GNC_b4g3_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:07:25 done e4g_GCC_b4g3_msi on msi 1.9 min
+22:08:36 start e4g_G0_b4g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:08:58 done e4g_GNC_b4g3_msi on msi 1.9 min
+22:10:09 start e4g_GN_b4g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:10:31 done e4g_G0_b4g4_msi on msi 1.9 min
+22:11:42 start e4g_GC_b4g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:12:04 done e4g_GN_b4g4_msi on msi 1.9 min
+22:13:15 start e4g_GCshuf_b4g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:13:37 done e4g_GC_b4g4_msi on msi 1.9 min
+22:14:48 start e4g_GCC_b4g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:15:20 done e4g_GCshuf_b4g4_msi on msi 2.1 min
+22:16:21 start e4g_GNC_b4g4_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:16:43 done e4g_GCC_b4g4_msi on msi 1.9 min
+22:17:54 start e4g_G0_b4g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:18:16 done e4g_GNC_b4g4_msi on msi 1.9 min
+22:19:27 start e4g_GN_b4g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:19:49 done e4g_G0_b4g5_msi on msi 1.9 min
+22:21:00 start e4g_GC_b4g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:21:22 done e4g_GN_b4g5_msi on msi 1.9 min
+22:22:33 start e4g_GCshuf_b4g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:22:55 done e4g_GC_b4g5_msi on msi 1.9 min
+22:24:06 start e4g_GCC_b4g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:24:38 done e4g_GCshuf_b4g5_msi on msi 2.1 min
+22:25:39 start e4g_GNC_b4g5_msi cpu on msi (free 10.9 GB) commit 1033af04  threads=1
+22:26:01 done e4g_GCC_b4g5_msi on msi 1.9 min
+22:27:33 done e4g_GNC_b4g5_msi on msi 1.9 min
+22:27:43 ACCOUNT submitted 36 | completed 36 {'msi': 36} | failed 0 | missing 0

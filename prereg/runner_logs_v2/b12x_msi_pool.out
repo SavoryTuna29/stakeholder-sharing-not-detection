@@ -1,0 +1,40 @@
+04:49:48 remote pool start: 18 jobs 
+04:49:51 checkout sync msi 2024bdeb want 2024bdeb OK
+04:49:51 start e4i_GCg_b12GC0_msi cpu on msi (free 11.0 GB) commit 2024bdeb  threads=1
+04:50:32 done e4i_GCg_b12GC0_msi on msi 0.7 min
+04:51:23 start e4i_GCfixg_b12GC0_msi cpu on msi (free 11.0 GB) commit 2024bdeb  threads=1
+04:52:05 done e4i_GCfixg_b12GC0_msi on msi 0.7 min
+04:52:55 start e4i_GCinert_b12GC0_msi cpu on msi (free 11.0 GB) commit 2024bdeb  threads=1
+04:53:37 done e4i_GCinert_b12GC0_msi on msi 0.7 min
+04:54:30 checkout sync msi 21413e9f want 21413e9f OK
+04:54:30 start e4i_GCg_b12GC1_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+04:55:11 done e4i_GCg_b12GC1_msi on msi 0.7 min
+04:56:02 start e4i_GCfixg_b12GC1_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+04:56:44 done e4i_GCfixg_b12GC1_msi on msi 0.7 min
+04:57:34 start e4i_GCinert_b12GC1_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+04:58:16 done e4i_GCinert_b12GC1_msi on msi 0.7 min
+04:59:07 start e4i_GCg_b12GC2_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+04:59:49 done e4i_GCg_b12GC2_msi on msi 0.7 min
+05:00:39 start e4i_GCfixg_b12GC2_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:01:21 done e4i_GCfixg_b12GC2_msi on msi 0.7 min
+05:02:12 start e4i_GCinert_b12GC2_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:02:53 done e4i_GCinert_b12GC2_msi on msi 0.7 min
+05:03:44 start e4i_GCg_b12GC3_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:04:26 done e4i_GCg_b12GC3_msi on msi 0.7 min
+05:05:16 start e4i_GCfixg_b12GC3_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:05:58 done e4i_GCfixg_b12GC3_msi on msi 0.7 min
+05:06:49 start e4i_GCinert_b12GC3_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:07:31 done e4i_GCinert_b12GC3_msi on msi 0.7 min
+05:08:21 start e4i_GCg_b12GC4_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:09:03 done e4i_GCg_b12GC4_msi on msi 0.7 min
+05:09:54 start e4i_GCfixg_b12GC4_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:10:36 done e4i_GCfixg_b12GC4_msi on msi 0.7 min
+05:11:26 start e4i_GCinert_b12GC4_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:12:08 done e4i_GCinert_b12GC4_msi on msi 0.7 min
+05:12:59 start e4i_GCg_b12GC5_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:13:40 done e4i_GCg_b12GC5_msi on msi 0.7 min
+05:14:31 start e4i_GCfixg_b12GC5_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:15:13 done e4i_GCfixg_b12GC5_msi on msi 0.7 min
+05:16:03 start e4i_GCinert_b12GC5_msi cpu on msi (free 11.0 GB) commit 21413e9f  threads=1
+05:16:45 done e4i_GCinert_b12GC5_msi on msi 0.7 min
+05:16:55 ACCOUNT submitted 18 | completed 18 {'msi': 18} | failed 0 | missing 0

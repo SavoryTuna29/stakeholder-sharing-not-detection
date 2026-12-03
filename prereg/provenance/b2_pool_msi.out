@@ -1,0 +1,74 @@
+15:22:45 remote pool start: 36 jobs 
+15:22:46 start e3b_A_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:24:17 start e3b_B_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:24:28 done e3b_A_b2t0 on msi 1.7 min
+15:25:49 start e3b_C_b2t0 cpu on msi (free 11.3 GB) commit ddd80a89  threads=1
+15:26:01 done e3b_B_b2t0 on msi 1.7 min
+15:27:21 start e3b_Ashuf_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:27:33 done e3b_C_b2t0 on msi 1.7 min
+15:28:54 start e3b_Bshuf_b2t0 cpu on msi (free 10.7 GB) commit ddd80a89  threads=1
+15:29:06 done e3b_Ashuf_b2t0 on msi 1.7 min
+15:30:26 start e3b_Anc_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:30:38 done e3b_Bshuf_b2t0 on msi 1.7 min
+15:32:00 done e3b_Anc_b2t0 on msi 1.6 min
+15:32:00 start e3b5_A_b2t0 cpu on msi (free 11.5 GB) commit ddd80a89  threads=1
+15:33:31 start e3b5_B_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:33:53 done e3b5_A_b2t0 on msi 1.9 min
+15:35:04 start e3b5_C_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:35:15 done e3b5_B_b2t0 on msi 1.7 min
+15:36:36 start e3b5_Ashuf_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:36:48 done e3b5_C_b2t0 on msi 1.7 min
+15:38:08 start e3b5_Bshuf_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:38:40 done e3b5_Ashuf_b2t0 on msi 2.1 min
+15:39:41 start e3b5_Anc_b2t0 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:39:53 done e3b5_Bshuf_b2t0 on msi 1.7 min
+15:41:13 start e3b_A_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:41:35 done e3b5_Anc_b2t0 on msi 1.9 min
+15:42:46 start e3b_B_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:42:58 done e3b_A_b2t1 on msi 1.7 min
+15:44:19 start e3b_C_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:44:31 done e3b_B_b2t1 on msi 1.7 min
+15:45:51 start e3b_Ashuf_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:46:03 done e3b_C_b2t1 on msi 1.7 min
+15:47:24 start e3b_Bshuf_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:47:36 done e3b_Ashuf_b2t1 on msi 1.7 min
+15:48:56 start e3b_Anc_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:49:08 done e3b_Bshuf_b2t1 on msi 1.7 min
+15:50:30 done e3b_Anc_b2t1 on msi 1.6 min
+15:50:30 start e3b5_A_b2t1 cpu on msi (free 11.5 GB) commit ddd80a89  threads=1
+15:52:01 start e3b5_B_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:52:23 done e3b5_A_b2t1 on msi 1.9 min
+15:53:34 start e3b5_C_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:53:45 done e3b5_B_b2t1 on msi 1.7 min
+15:55:06 start e3b5_Ashuf_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:55:18 done e3b5_C_b2t1 on msi 1.7 min
+15:56:39 start e3b5_Bshuf_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:57:00 done e3b5_Ashuf_b2t1 on msi 1.9 min
+15:58:11 start e3b5_Anc_b2t1 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+15:58:23 done e3b5_Bshuf_b2t1 on msi 1.7 min
+15:59:43 start e3b_A_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:00:05 done e3b5_Anc_b2t1 on msi 1.9 min
+16:01:16 start e3b_B_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:01:28 done e3b_A_b2t2 on msi 1.7 min
+16:02:48 start e3b_C_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:03:00 done e3b_B_b2t2 on msi 1.7 min
+16:04:21 start e3b_Ashuf_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:04:32 done e3b_C_b2t2 on msi 1.7 min
+16:05:53 start e3b_Bshuf_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:06:05 done e3b_Ashuf_b2t2 on msi 1.7 min
+16:07:26 start e3b_Anc_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:07:38 done e3b_Bshuf_b2t2 on msi 1.7 min
+16:08:59 done e3b_Anc_b2t2 on msi 1.6 min
+16:09:00 start e3b5_A_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:10:31 start e3b5_B_b2t2 cpu on msi (free 11.3 GB) commit ddd80a89  threads=1
+16:11:02 done e3b5_A_b2t2 on msi 2.0 min
+16:12:03 start e3b5_C_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:12:15 done e3b5_B_b2t2 on msi 1.7 min
+16:13:35 start e3b5_Ashuf_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:13:47 done e3b5_C_b2t2 on msi 1.7 min
+16:15:08 start e3b5_Bshuf_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:15:40 done e3b5_Ashuf_b2t2 on msi 2.1 min
+16:16:40 start e3b5_Anc_b2t2 cpu on msi (free 11.4 GB) commit ddd80a89  threads=1
+16:16:52 done e3b5_Bshuf_b2t2 on msi 1.7 min
+16:18:34 done e3b5_Anc_b2t2 on msi 1.9 min
+16:18:44 ACCOUNT submitted 36 | completed 36 {'msi': 36} | failed 0 | missing 0

@@ -1,0 +1,15 @@
+01:38:31 start e4k_GCown_b14k1_GC0 (cap 12, floor 8192 MB, pid 493365)
+01:38:45 start e4k_GCinert_b14k1_GC0 (cap 12, floor 8192 MB, pid 493450)
+01:38:55 done e4k_GCown_b14k1_GC0 rc 0
+01:41:37 start e4k_GCown_b14k1_GC1 (cap 12, floor 8192 MB, pid 494036)
+01:41:47 done e4k_GCinert_b14k1_GC0 rc 0
+01:41:50 start e4k_GCinert_b14k1_GC1 (cap 12, floor 8192 MB, pid 494116)
+01:42:01 done e4k_GCown_b14k1_GC1 rc 0
+01:45:14 start e4k_GCown_b14k1_GC2 (cap 12, floor 8192 MB, pid 494762)
+01:45:24 done e4k_GCinert_b14k1_GC1 rc 0
+01:47:03 start e4k_GCinert_b14k1_GC2 (cap 12, floor 8192 MB, pid 495112)
+01:47:13 done e4k_GCown_b14k1_GC2 rc 0
+01:48:51 start e4k_GCown_b14k1_GC3 (cap 12, floor 8192 MB, pid 495462)
+01:49:02 done e4k_GCinert_b14k1_GC2 rc 0
+01:52:15 start e4k_GCinert_b14k1_GC3 (cap 12, floor 8192 MB, pid 496092)
+01:52:25 done e4k_GCown_b14k1_GC3 rc 0

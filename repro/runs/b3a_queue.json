@@ -1,0 +1,422 @@
+[
+{
+"out": "e3c_PC_b3a0",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a00,_b3a01,_b3a02,_b3a03,_b3a04,_b3a05,_b3a06,_b3a07,_b3a08,_b3a09",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a0",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a00,_b3a01,_b3a02,_b3a03,_b3a04,_b3a05,_b3a06,_b3a07,_b3a08,_b3a09",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a1",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a10,_b3a11,_b3a12,_b3a13,_b3a14,_b3a15,_b3a16,_b3a17,_b3a18,_b3a19",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a1",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a10,_b3a11,_b3a12,_b3a13,_b3a14,_b3a15,_b3a16,_b3a17,_b3a18,_b3a19",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a2",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a20,_b3a21,_b3a22,_b3a23,_b3a24,_b3a25,_b3a26,_b3a27,_b3a28,_b3a29",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a2",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a20,_b3a21,_b3a22,_b3a23,_b3a24,_b3a25,_b3a26,_b3a27,_b3a28,_b3a29",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a3",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a30,_b3a31,_b3a32,_b3a33,_b3a34,_b3a35,_b3a36,_b3a37,_b3a38,_b3a39",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a3",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a30,_b3a31,_b3a32,_b3a33,_b3a34,_b3a35,_b3a36,_b3a37,_b3a38,_b3a39",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a4",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a40,_b3a41,_b3a42,_b3a43,_b3a44,_b3a45,_b3a46,_b3a47,_b3a48,_b3a49",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a4",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a40,_b3a41,_b3a42,_b3a43,_b3a44,_b3a45,_b3a46,_b3a47,_b3a48,_b3a49",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a5",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a50,_b3a51,_b3a52,_b3a53,_b3a54,_b3a55,_b3a56,_b3a57,_b3a58,_b3a59",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a5",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a50,_b3a51,_b3a52,_b3a53,_b3a54,_b3a55,_b3a56,_b3a57,_b3a58,_b3a59",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a6",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a60,_b3a61,_b3a62,_b3a63,_b3a64,_b3a65,_b3a66,_b3a67,_b3a68,_b3a69",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a6",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a60,_b3a61,_b3a62,_b3a63,_b3a64,_b3a65,_b3a66,_b3a67,_b3a68,_b3a69",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a7",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a70,_b3a71,_b3a72,_b3a73,_b3a74,_b3a75,_b3a76,_b3a77,_b3a78,_b3a79",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a7",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a70,_b3a71,_b3a72,_b3a73,_b3a74,_b3a75,_b3a76,_b3a77,_b3a78,_b3a79",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a8",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a80,_b3a81,_b3a82,_b3a83,_b3a84,_b3a85,_b3a86,_b3a87,_b3a88,_b3a89",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a8",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a80,_b3a81,_b3a82,_b3a83,_b3a84,_b3a85,_b3a86,_b3a87,_b3a88,_b3a89",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_PC_b3a9",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a90,_b3a91,_b3a92,_b3a93,_b3a94,_b3a95,_b3a96,_b3a97,_b3a98,_b3a99",
+"--gens",
+"300",
+"--set",
+"PERSIST=1",
+"NODEATH=1",
+"INV_FREE=1"
+]
+},
+{
+"out": "e3c_RC_b3a9",
+"script": "e3c_sim.py",
+"kind": "cpu",
+"ram": 0.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b3a90,_b3a91,_b3a92,_b3a93,_b3a94,_b3a95,_b3a96,_b3a97,_b3a98,_b3a99",
+"--gens",
+"300",
+"--set",
+"PERSIST=0",
+"NODEATH=1",
+"INV_FREE=1"
+]
+}
+]

@@ -1,0 +1,7 @@
+b9007826b437f2d2c010deb335955e6111b9ea1da31fc45f5b4541dad26c3edd  designs/b12_gossip_gene.md
+f81538f0925ac50e0336a2f5f94259092b1d7acfdc19a1fd6d7d9f99c26d4be0  b12_score.py
+10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a  readout_guard.py
+eec9d8e337c9a1d21391ca5fb6a88b46ae7598c8fd3d19ce85643ffae423185c  e4i_sim.py
+81b20787bcf95fbb81cb91114fb2e8fe4cdb18bc91ad9560f683df5b48a09671  runs/b12_queue_pit.json
+4ad2b15a0eeae648cd25bd9f17b06165f0cb1fc47abfcb182b89f3f0ed183095  runs/b12_queue_msi.json
+# code commit 8adeb79; frozen by the commit that adds this file, before any b12 run (date at hashing: 23:53:43)

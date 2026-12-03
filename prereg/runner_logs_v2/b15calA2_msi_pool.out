@@ -1,0 +1,31 @@
+02:46:12 remote pool start: 4 jobs 
+02:46:14 checkout sync msi 313ec61a want 313ec61a OK
+02:46:14 start e4l_cal_A2p5s05_0 cpu on msi (free 11.0 GB) commit 313ec61a  threads=1
+02:46:24 FAILED e4l_cal_A2p5s05_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:47:46 checkout sync msi b2cd4bd4 want b2cd4bd4 OK
+02:47:46 start e4l_cal_A2p5s10_0 cpu on msi (free 11.0 GB) commit b2cd4bd4  threads=1
+02:47:56 FAILED e4l_cal_A2p5s10_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:49:17 start e4l_cal_A2p10s05_0 cpu on msi (free 11.0 GB) commit b2cd4bd4  threads=1
+02:50:09 done e4l_cal_A2p10s05_0 on msi 0.9 min
+02:50:49 start e4l_cal_A2p10s10_0 cpu on msi (free 11.0 GB) commit b2cd4bd4  threads=1
+02:51:41 done e4l_cal_A2p10s10_0 on msi 0.9 min
+02:52:21 start e4l_cal_A2p5s05_0 cpu on msi (free 10.8 GB) commit b2cd4bd4  threads=1
+02:52:31 FAILED e4l_cal_A2p5s05_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:53:52 start e4l_cal_A2p5s10_0 cpu on msi (free 10.9 GB) commit b2cd4bd4  threads=1
+02:54:02 FAILED e4l_cal_A2p5s10_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:55:23 start e4l_cal_A2p5s05_0 cpu on msi (free 11.1 GB) commit b2cd4bd4  threads=1
+02:55:33 FAILED e4l_cal_A2p5s05_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:56:54 start e4l_cal_A2p5s10_0 cpu on msi (free 11.1 GB) commit b2cd4bd4  threads=1
+02:57:04 FAILED e4l_cal_A2p5s10_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:58:24 start e4l_cal_A2p5s05_0 cpu on msi (free 11.1 GB) commit b2cd4bd4  threads=1
+02:58:34 FAILED e4l_cal_A2p5s05_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+02:59:55 start e4l_cal_A2p5s10_0 cpu on msi (free 11.1 GB) commit b2cd4bd4  threads=1
+03:00:05 FAILED e4l_cal_A2p5s10_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+03:01:26 start e4l_cal_A2p5s05_0 cpu on msi (free 11.1 GB) commit b2cd4bd4  threads=1
+03:01:36 FAILED e4l_cal_A2p5s05_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+03:02:56 start e4l_cal_A2p5s10_0 cpu on msi (free 11.1 GB) commit b2cd4bd4  threads=1
+03:03:06 FAILED e4l_cal_A2p5s10_0 on msi rc 1 rk\alife\e4l_sim.py", line 741, in <module> |     main() |     ~~~~^^ |   File "C:\work\alife\e4l_sim.py", line 711, in main |     assert ap_ok, "group size must be even, divide n, and leave GOSSIP_K gossipers" |            ^^^^^ | AssertionError: group size must be even, divide n, and leave GOSSIP_K gossipers | 
+03:03:16 ACCOUNT submitted 4 | completed 2 {'msi': 2} | failed 2 | missing 2
+03:03:16   NOT-COMPLETED e4l_cal_A2p5s05_0 msi
+03:03:16   NOT-COMPLETED e4l_cal_A2p5s10_0 msi
+03:03:16 REMOTE POOL ACCOUNTING FAILED

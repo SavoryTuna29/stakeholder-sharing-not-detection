@@ -1,0 +1,46 @@
+95dd0d2 2026-12-02 23:00:04 -0600 Batch 9 msi replicate queued (exploratory)
+2dc4edb 2026-12-02 21:39:38 -0600 Batch 9 FROZEN: hashed before any run
+51aa90f 2026-12-02 21:35:36 -0600 Batch 8: stakeholder-feedback readout (e3d_sim, exploratory manipulation check for paper 7)
+a4d8cda 2026-12-02 21:34:32 -0600 Pool knows e4h_sim; batch 7 msi replicate queued after batch 4
+9f8d8c0 2026-12-02 21:31:21 -0600 Batch 4 msi cross-class replicate (exploratory): note and queue
+edb56c0 2026-12-02 21:19:58 -0600 Addendum A (ST-7) FROZEN: hashed before any run
+02b5209 2026-12-02 21:05:37 -0600 Batch 7 FROZEN: hashed before any run
+c7b042f 2026-12-02 19:15:02 -0600 Batch 4 prereg frozen: gossip in the stakeholder village (designs/b4_gossip.md + sha256)
+176567b 2026-12-02 19:15:01 -0600 Batch 4 code: e4g_sim (gossip mode switch + rep readouts), tests 7/7, scorer
+53bd07c 2026-12-02 18:31:57 -0600 PIT CPU runner (3-job cap under games, pit_reserve); b3x replicate moved to PIT
+1a8be7d 2026-12-02 17:04:18 -0600 Batch 3 AMD replicate note (exploratory)
+68f8893 2026-12-02 16:34:45 -0600 Batch 3 FROZEN: hashed before any _b3s run
+24803ea 2026-12-02 16:33:48 -0600 Batch 3 (stakeholder) queue + scorer; pool knows e3c_sim; paper 6 analysis script
+ddd80a8 2026-12-02 15:22:31 -0600 Batch 2 FROZEN: prereg, scorer and code hashed before any scored run
+26725ee 2026-12-02 15:22:30 -0600 Batch 2 prereg; E1b pinned to nucbox (BLAS kernels differ across AMD hosts); calibration results
+4d66561 2026-12-02 15:15:35 -0600 E3b: exogenous pair turnover (BREAK_P); calibration plan declared; E1b logs rule bits sent
+
+# Version 2 (paper 7, batches 11-18): commits from the authors' research repository, newest first
+ad152f6 2026-12-03 05:17:13 -0600 b12x: batch 12 GC byte-identical on msi and PIT (54/54 files)
+2024bde 2026-12-03 04:49:47 -0600 b12x: cross-class byte replicate of batch 12 GC on msi
+ffe67d2 2026-12-03 04:49:30 -0600 Batch 18 results: P-1, P-4 HIT (discrimination evolves, weakly); P-2, P-3 miss (gossip unused); cue analysis
+10d542d 2026-12-03 04:35:36 -0600 Batch 17r: fresh-seed replicate matches batch 17 on every contrast
+c127684 2026-12-03 04:00:51 -0600 Batch 17r (exploratory): fresh-seed replicate on nucbox
+b14a08b 2026-12-03 03:59:53 -0600 b16 A1: seeds 8-9 on nucbox (byte check before scoring)
+adb9699 2026-12-03 03:48:24 -0600 Batch 17 results: P-1, P-2, P-4, P-5, P-6 HIT, P-3 miss; scorer deviation D1
+39f41fb 2026-12-03 03:15:28 -0600 Batch 18 prereg frozen (b15 Stage B): parasite discrimination evolving in established villages; frozen control; cue analysis
+78d6621 2026-12-03 03:11:56 -0600 Batch 17 prereg frozen: stakeholder link unbundled (e4m: INV_NOCOST, INV_NOCAP, NOSTEAL; msi)
+6c83686 2026-12-03 03:09:44 -0600 b15 A2 result: criterion not met (planted own rule costly), but parasite discrimination evolves (para_gap ~doubles)
+ede530b 2026-12-03 03:03:38 -0600 b15 A2 deviation: PARA_N 5 impossible (group size); replaced by 20
+b2cd4bd 2026-12-03 02:46:22 -0600 b15: invasion drivers (stage A, A2)
+313ec61 2026-12-03 02:46:11 -0600 Batch 15 stage A result (no world where detection pays) and stage A2 extension (parasites into established villages)
+0ae6bd4 2026-12-03 02:32:04 -0600 Batch 14 results: P-1, P-2 HIT -- own-record detection gene purged in GC and RG (gate passed)
+d71fb7b 2026-12-03 02:16:39 -0600 Batch 13: manipulation gate failed (2/60 identical in r1, tol 1) -> invalid as confirmatory; exploratory numbers
+643201f 2026-12-03 02:15:54 -0600 Batch 15 stage A (exploratory): parasite world e4l_sim, invasion test, calibration grid on msi
+a20f3ff 2026-12-03 01:38:18 -0600 Batch 14 prereg frozen: heritable own-record detection gene (e4k, PIT)
+a3a4c2d 2026-12-03 00:48:40 -0600 Batch 13 prereg frozen: confirmatory GC replication with registered trigger-rate exclusion (msi)
+3e60b19 2026-12-03 00:43:06 -0600 Batch 12 results: RG P-3 HIT, P-4 null; GC exploratory only (gate failed)
+a32c7c9 2026-12-03 00:02:36 -0600 b12 A3: GC invalid (confirmatory), exploratory only; checklist: register minimum trigger rate for gene insertions
+927e45a 2026-12-03 00:02:07 -0600 b12 A2: clipping check for _b4g56 -- not clipping (trigger almost absent); GC invalid under lead's rule
+1e1ad54 2026-12-03 00:00:35 -0600 Structural guard after batch 10: strict config (cfg_guard) + registered manipulation check (mancheck)
+a897426 2026-12-02 23:53:43 -0600 Batch 12 FROZEN: hashed before any run
+8adeb79 2026-12-02 23:53:42 -0600 Batch 12 (heritable gossip-refusal gene): prereg and queues
+bd14e3d 2026-12-02 23:25:22 -0600 Batch 11 own-record rule: detection costly in both environments
+be8bdad 2026-12-02 23:20:33 -0600 Batch 11 addition: own-record detection invasion test (exploratory)
+45dfe84 2026-12-02 23:20:13 -0600 Batch 11 result: gossip-conditioned refusal does not pay (GC neutral-to-costly, RG strongly costly)
+6a2027d 2026-12-02 23:17:23 -0600 Batch 11 (exploratory): invasion test for gossip-conditioned refusal

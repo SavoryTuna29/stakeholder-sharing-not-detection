@@ -1,0 +1,1092 @@
+[
+{
+"out": "e4n_Bon_b18u1_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u1_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u1_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u1_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u1_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u1_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u1_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u1_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u1_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u1_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u1_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u1_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u1_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u1_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u1_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u1_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u1_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u1_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u1_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u1_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u1",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u2_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u2_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u2_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u2_0",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g10,_b4g11,_b4g12,_b4g13,_b4g14,_b4g15,_b4g16,_b4g17,_b4g18,_b4g19",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u2_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u2_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u2_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u2_1",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g20,_b4g21,_b4g22,_b4g23,_b4g24,_b4g25,_b4g26,_b4g27,_b4g28,_b4g29",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u2_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u2_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u2_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u2_2",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g30,_b4g31,_b4g32,_b4g33,_b4g34,_b4g35,_b4g36,_b4g37,_b4g38,_b4g39",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u2_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u2_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u2_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u2_3",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g40,_b4g41,_b4g42,_b4g43,_b4g44,_b4g45,_b4g46,_b4g47,_b4g48,_b4g49",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+},
+{
+"out": "e4n_Bon_b18u2_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0"
+]
+},
+{
+"out": "e4n_Bfix_b18u2_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=3"
+]
+},
+{
+"out": "e4n_Boff_b18u2_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=1"
+]
+},
+{
+"out": "e4n_Bfrz_b18u2_4",
+"script": "e4n_sim.py",
+"kind": "cpu",
+"ram": 0.3,
+"hosts": [
+"msi"
+],
+"args": [
+"--world",
+"A",
+"--tags",
+"_b4g50,_b4g51,_b4g52,_b4g53,_b4g54,_b4g55,_b4g56,_b4g57,_b4g58,_b4g59",
+"--gens",
+"100",
+"--set",
+"PERSIST=1",
+"GOSSIP_K=8",
+"GOSSIP_SD=0",
+"PARA_N=10",
+"PARA_STEAL=1.0",
+"PARA_SEND=0.0",
+"SEED_SALT=_u2",
+"INIT_GLOB=C:/work/b13_init/runs/j2live/e4g_GC_b4g*",
+"GOSSIP_MODE=0",
+"FREEZE_G=1"
+]
+}
+]

@@ -1,0 +1,114 @@
+00:48:48 remote pool start: 54 jobs 
+00:48:51 checkout sync msi a3a4c2db want a3a4c2db OK
+00:48:51 start e4j_GCg_b13r1_GC0 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:49:42 done e4j_GCg_b13r1_GC0 on msi 0.8 min
+00:50:23 start e4j_GCfixg_b13r1_GC0 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:51:13 done e4j_GCfixg_b13r1_GC0 on msi 0.8 min
+00:51:54 start e4j_GCinert_b13r1_GC0 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:52:44 done e4j_GCinert_b13r1_GC0 on msi 0.8 min
+00:53:25 start e4j_GCg_b13r1_GC1 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:54:15 done e4j_GCg_b13r1_GC1 on msi 0.8 min
+00:54:56 start e4j_GCfixg_b13r1_GC1 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:55:47 done e4j_GCfixg_b13r1_GC1 on msi 0.8 min
+00:56:28 start e4j_GCinert_b13r1_GC1 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:57:18 done e4j_GCinert_b13r1_GC1 on msi 0.8 min
+00:57:59 start e4j_GCg_b13r1_GC2 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+00:58:50 done e4j_GCg_b13r1_GC2 on msi 0.8 min
+00:59:31 start e4j_GCfixg_b13r1_GC2 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:00:23 done e4j_GCfixg_b13r1_GC2 on msi 0.9 min
+01:01:04 start e4j_GCinert_b13r1_GC2 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:01:55 done e4j_GCinert_b13r1_GC2 on msi 0.8 min
+01:02:35 start e4j_GCg_b13r1_GC3 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:03:26 done e4j_GCg_b13r1_GC3 on msi 0.8 min
+01:04:07 start e4j_GCfixg_b13r1_GC3 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:04:58 done e4j_GCfixg_b13r1_GC3 on msi 0.8 min
+01:05:38 start e4j_GCinert_b13r1_GC3 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:06:29 done e4j_GCinert_b13r1_GC3 on msi 0.8 min
+01:07:10 start e4j_GCg_b13r1_GC4 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:08:01 done e4j_GCg_b13r1_GC4 on msi 0.8 min
+01:08:41 start e4j_GCfixg_b13r1_GC4 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:09:32 done e4j_GCfixg_b13r1_GC4 on msi 0.8 min
+01:10:13 start e4j_GCinert_b13r1_GC4 cpu on msi (free 11.0 GB) commit a3a4c2db  threads=1
+01:11:03 done e4j_GCinert_b13r1_GC4 on msi 0.8 min
+01:11:44 start e4j_GCg_b13r1_GC5 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:12:34 done e4j_GCg_b13r1_GC5 on msi 0.8 min
+01:13:15 start e4j_GCfixg_b13r1_GC5 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:14:05 done e4j_GCfixg_b13r1_GC5 on msi 0.8 min
+01:14:46 start e4j_GCinert_b13r1_GC5 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:15:37 done e4j_GCinert_b13r1_GC5 on msi 0.8 min
+01:16:17 start e4j_GCg_b13r2_GC0 cpu on msi (free 11.0 GB) commit a3a4c2db  threads=1
+01:17:08 done e4j_GCg_b13r2_GC0 on msi 0.8 min
+01:17:48 start e4j_GCfixg_b13r2_GC0 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:18:39 done e4j_GCfixg_b13r2_GC0 on msi 0.8 min
+01:19:20 start e4j_GCinert_b13r2_GC0 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:20:10 done e4j_GCinert_b13r2_GC0 on msi 0.8 min
+01:20:51 start e4j_GCg_b13r2_GC1 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:21:41 done e4j_GCg_b13r2_GC1 on msi 0.8 min
+01:22:31 start e4j_GCfixg_b13r2_GC1 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:23:21 done e4j_GCfixg_b13r2_GC1 on msi 0.8 min
+01:24:11 start e4j_GCinert_b13r2_GC1 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:25:00 done e4j_GCinert_b13r2_GC1 on msi 0.8 min
+01:25:51 start e4j_GCg_b13r2_GC2 cpu on msi (free 11.0 GB) commit a3a4c2db  threads=1
+01:26:40 done e4j_GCg_b13r2_GC2 on msi 0.8 min
+01:27:30 start e4j_GCfixg_b13r2_GC2 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:28:20 done e4j_GCfixg_b13r2_GC2 on msi 0.8 min
+01:29:10 start e4j_GCinert_b13r2_GC2 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:30:00 done e4j_GCinert_b13r2_GC2 on msi 0.8 min
+01:30:51 start e4j_GCg_b13r2_GC3 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:31:40 done e4j_GCg_b13r2_GC3 on msi 0.8 min
+01:32:31 start e4j_GCfixg_b13r2_GC3 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:33:20 done e4j_GCfixg_b13r2_GC3 on msi 0.8 min
+01:34:11 start e4j_GCinert_b13r2_GC3 cpu on msi (free 11.1 GB) commit a3a4c2db  threads=1
+01:34:54 done e4j_GCinert_b13r2_GC3 on msi 0.7 min
+01:35:47 checkout sync msi d06bc4b2 want d06bc4b2 OK
+01:35:47 start e4j_GCg_b13r2_GC4 cpu on msi (free 11.1 GB) commit d06bc4b2  threads=1
+01:36:35 done e4j_GCg_b13r2_GC4 on msi 0.8 min
+01:37:26 start e4j_GCfixg_b13r2_GC4 cpu on msi (free 11.1 GB) commit d06bc4b2  threads=1
+01:38:14 done e4j_GCfixg_b13r2_GC4 on msi 0.8 min
+01:39:06 checkout sync msi 3bb45772 want 3bb45772 OK
+01:39:06 start e4j_GCinert_b13r2_GC4 cpu on msi (free 11.1 GB) commit 3bb45772  threads=1
+01:39:55 done e4j_GCinert_b13r2_GC4 on msi 0.8 min
+01:40:47 checkout sync msi 02b7f48e want 02b7f48e OK
+01:40:47 start e4j_GCg_b13r2_GC5 cpu on msi (free 11.1 GB) commit 02b7f48e  threads=1
+01:41:35 done e4j_GCg_b13r2_GC5 on msi 0.8 min
+01:42:26 start e4j_GCfixg_b13r2_GC5 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+01:43:14 done e4j_GCfixg_b13r2_GC5 on msi 0.8 min
+01:44:05 start e4j_GCinert_b13r2_GC5 cpu on msi (free 11.1 GB) commit 02b7f48e  threads=1
+01:44:53 done e4j_GCinert_b13r2_GC5 on msi 0.8 min
+01:45:44 start e4j_GCg_b13r3_GC0 cpu on msi (free 11.1 GB) commit 02b7f48e  threads=1
+01:46:33 done e4j_GCg_b13r3_GC0 on msi 0.8 min
+01:47:23 start e4j_GCfixg_b13r3_GC0 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+01:48:12 done e4j_GCfixg_b13r3_GC0 on msi 0.8 min
+01:49:03 start e4j_GCinert_b13r3_GC0 cpu on msi (free 11.1 GB) commit 02b7f48e  threads=1
+01:49:51 done e4j_GCinert_b13r3_GC0 on msi 0.8 min
+01:50:41 start e4j_GCg_b13r3_GC1 cpu on msi (free 11.1 GB) commit 02b7f48e  threads=1
+01:51:30 done e4j_GCg_b13r3_GC1 on msi 0.8 min
+01:52:20 start e4j_GCfixg_b13r3_GC1 cpu on msi (free 11.1 GB) commit 02b7f48e  threads=1
+01:53:08 done e4j_GCfixg_b13r3_GC1 on msi 0.8 min
+01:53:59 start e4j_GCinert_b13r3_GC1 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+01:54:47 done e4j_GCinert_b13r3_GC1 on msi 0.8 min
+01:55:38 start e4j_GCg_b13r3_GC2 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+01:56:26 done e4j_GCg_b13r3_GC2 on msi 0.8 min
+01:57:17 start e4j_GCfixg_b13r3_GC2 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+01:58:05 done e4j_GCfixg_b13r3_GC2 on msi 0.8 min
+01:58:56 start e4j_GCinert_b13r3_GC2 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+01:59:44 done e4j_GCinert_b13r3_GC2 on msi 0.8 min
+02:00:35 start e4j_GCg_b13r3_GC3 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:01:24 done e4j_GCg_b13r3_GC3 on msi 0.8 min
+02:02:14 start e4j_GCfixg_b13r3_GC3 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:03:03 done e4j_GCfixg_b13r3_GC3 on msi 0.8 min
+02:03:53 start e4j_GCinert_b13r3_GC3 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:04:42 done e4j_GCinert_b13r3_GC3 on msi 0.8 min
+02:05:32 start e4j_GCg_b13r3_GC4 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:06:21 done e4j_GCg_b13r3_GC4 on msi 0.8 min
+02:07:12 start e4j_GCfixg_b13r3_GC4 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:08:00 done e4j_GCfixg_b13r3_GC4 on msi 0.8 min
+02:08:51 start e4j_GCinert_b13r3_GC4 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:09:39 done e4j_GCinert_b13r3_GC4 on msi 0.8 min
+02:10:30 start e4j_GCg_b13r3_GC5 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:11:18 done e4j_GCg_b13r3_GC5 on msi 0.8 min
+02:12:09 start e4j_GCfixg_b13r3_GC5 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:12:58 done e4j_GCfixg_b13r3_GC5 on msi 0.8 min
+02:13:48 start e4j_GCinert_b13r3_GC5 cpu on msi (free 11.0 GB) commit 02b7f48e  threads=1
+02:14:37 done e4j_GCinert_b13r3_GC5 on msi 0.8 min
+02:14:47 ACCOUNT submitted 54 | completed 54 {'msi': 54} | failed 0 | missing 0

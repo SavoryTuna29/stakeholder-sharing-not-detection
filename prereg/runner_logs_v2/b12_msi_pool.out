@@ -1,0 +1,66 @@
+23:54:23 remote pool start: 30 jobs 
+23:54:26 checkout sync msi a897426c want a897426c OK
+23:54:26 start e4i_RGg_b12RG0 cpu on msi (free 11.1 GB) commit a897426c  threads=1
+23:55:08 done e4i_RGg_b12RG0 on msi 0.7 min
+23:55:59 start e4i_RGfixg_b12RG0 cpu on msi (free 11.1 GB) commit a897426c  threads=1
+23:56:40 done e4i_RGfixg_b12RG0 on msi 0.7 min
+23:57:31 start e4i_RGinert_b12RG0 cpu on msi (free 11.1 GB) commit a897426c  threads=1
+23:58:03 done e4i_RGinert_b12RG0 on msi 0.5 min
+23:59:04 start e4i_RGg_b12RG1 cpu on msi (free 11.1 GB) commit a897426c  threads=1
+23:59:45 done e4i_RGg_b12RG1 on msi 0.7 min
+00:00:38 checkout sync msi 1e1ad54b want 1e1ad54b OK
+00:00:38 start e4i_RGfixg_b12RG1 cpu on msi (free 11.1 GB) commit 1e1ad54b  threads=1
+00:01:20 done e4i_RGfixg_b12RG1 on msi 0.7 min
+00:02:12 checkout sync msi 927e45a6 want 927e45a6 OK
+00:02:12 start e4i_RGinert_b12RG1 cpu on msi (free 11.1 GB) commit 927e45a6  threads=1
+00:02:44 done e4i_RGinert_b12RG1 on msi 0.5 min
+00:03:47 checkout sync msi a32c7c91 want a32c7c91 OK
+00:03:47 start e4i_RGg_b12RG2 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:04:29 done e4i_RGg_b12RG2 on msi 0.7 min
+00:05:20 start e4i_RGfixg_b12RG2 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:06:02 done e4i_RGfixg_b12RG2 on msi 0.7 min
+00:06:53 start e4i_RGinert_b12RG2 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:07:35 done e4i_RGinert_b12RG2 on msi 0.7 min
+00:08:26 start e4i_RGg_b12RG3 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:09:08 done e4i_RGg_b12RG3 on msi 0.7 min
+00:09:58 start e4i_RGfixg_b12RG3 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:10:40 done e4i_RGfixg_b12RG3 on msi 0.7 min
+00:11:31 start e4i_RGinert_b12RG3 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:12:13 done e4i_RGinert_b12RG3 on msi 0.7 min
+00:13:04 start e4i_RGg_b12RG4 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:13:46 done e4i_RGg_b12RG4 on msi 0.7 min
+00:14:37 start e4i_RGfixg_b12RG4 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:15:19 done e4i_RGfixg_b12RG4 on msi 0.7 min
+00:16:10 start e4i_RGinert_b12RG4 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:16:52 done e4i_RGinert_b12RG4 on msi 0.7 min
+00:17:43 start e4i_RGg_b12RG5 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:18:25 done e4i_RGg_b12RG5 on msi 0.7 min
+00:19:16 start e4i_RGfixg_b12RG5 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:19:58 done e4i_RGfixg_b12RG5 on msi 0.7 min
+00:20:49 start e4i_RGinert_b12RG5 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:21:31 done e4i_RGinert_b12RG5 on msi 0.7 min
+00:22:22 start e4i_RGg_b12RG6 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:23:04 done e4i_RGg_b12RG6 on msi 0.7 min
+00:23:55 start e4i_RGfixg_b12RG6 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:24:37 done e4i_RGfixg_b12RG6 on msi 0.7 min
+00:25:28 start e4i_RGinert_b12RG6 cpu on msi (free 11.0 GB) commit a32c7c91  threads=1
+00:26:00 done e4i_RGinert_b12RG6 on msi 0.5 min
+00:27:01 start e4i_RGg_b12RG7 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:27:43 done e4i_RGg_b12RG7 on msi 0.7 min
+00:28:34 start e4i_RGfixg_b12RG7 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:29:16 done e4i_RGfixg_b12RG7 on msi 0.7 min
+00:30:07 start e4i_RGinert_b12RG7 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:30:39 done e4i_RGinert_b12RG7 on msi 0.5 min
+00:31:40 start e4i_RGg_b12RG8 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:32:22 done e4i_RGg_b12RG8 on msi 0.7 min
+00:33:13 start e4i_RGfixg_b12RG8 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:33:55 done e4i_RGfixg_b12RG8 on msi 0.7 min
+00:34:46 start e4i_RGinert_b12RG8 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:35:28 done e4i_RGinert_b12RG8 on msi 0.7 min
+00:36:19 start e4i_RGg_b12RG9 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:37:01 done e4i_RGg_b12RG9 on msi 0.7 min
+00:37:52 start e4i_RGfixg_b12RG9 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:38:34 done e4i_RGfixg_b12RG9 on msi 0.7 min
+00:39:24 start e4i_RGinert_b12RG9 cpu on msi (free 11.1 GB) commit a32c7c91  threads=1
+00:40:07 done e4i_RGinert_b12RG9 on msi 0.7 min
+00:40:17 ACCOUNT submitted 30 | completed 30 {'msi': 30} | failed 0 | missing 0

@@ -1,0 +1,196 @@
+{
+ "runs": {
+  "P": [
+   "e4m_P_b17r?/_b17r*"
+  ],
+  "PI": [
+   "e4m_PI_b17r?/_b17r*"
+  ],
+  "Pcost": [
+   "e4m_Pcost_b17r?/_b17r*"
+  ],
+  "Pcap": [
+   "e4m_Pcap_b17r?/_b17r*"
+  ],
+  "PN": [
+   "e4m_PN_b17r?/_b17r*"
+  ],
+  "Pns": [
+   "e4m_Pns_b17r?/_b17r*"
+  ],
+  "PIns": [
+   "e4m_PIns_b17r?/_b17r*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "P",
+    "PI",
+    "Pcost",
+    "Pcap",
+    "PN",
+    "Pns",
+    "PIns"
+   ],
+   "key": "PERSIST",
+   "value": true
+  },
+  {
+   "arms": [
+    "PI",
+    "PIns"
+   ],
+   "key": "INV_FREE",
+   "value": true
+  },
+  {
+   "arms": [
+    "P",
+    "Pcost",
+    "Pcap",
+    "PN",
+    "Pns"
+   ],
+   "key": "INV_FREE",
+   "value": false
+  },
+  {
+   "arms": [
+    "Pcost"
+   ],
+   "key": "INV_NOCOST",
+   "value": true
+  },
+  {
+   "arms": [
+    "P",
+    "PI",
+    "Pcap",
+    "PN",
+    "Pns",
+    "PIns"
+   ],
+   "key": "INV_NOCOST",
+   "value": false
+  },
+  {
+   "arms": [
+    "Pcap"
+   ],
+   "key": "INV_NOCAP",
+   "value": true
+  },
+  {
+   "arms": [
+    "P",
+    "PI",
+    "Pcost",
+    "PN",
+    "Pns",
+    "PIns"
+   ],
+   "key": "INV_NOCAP",
+   "value": false
+  },
+  {
+   "arms": [
+    "PN"
+   ],
+   "key": "NODEATH",
+   "value": true
+  },
+  {
+   "arms": [
+    "P",
+    "PI",
+    "Pcost",
+    "Pcap",
+    "Pns",
+    "PIns"
+   ],
+   "key": "NODEATH",
+   "value": false
+  },
+  {
+   "arms": [
+    "Pns",
+    "PIns"
+   ],
+   "key": "NOSTEAL",
+   "value": true
+  },
+  {
+   "arms": [
+    "P",
+    "PI",
+    "Pcost",
+    "Pcap",
+    "PN"
+   ],
+   "key": "NOSTEAL",
+   "value": false
+  }
+ ],
+ "differ": [
+  [
+   "P",
+   "PI"
+  ],
+  [
+   "P",
+   "Pcost"
+  ],
+  [
+   "P",
+   "Pcap"
+  ],
+  [
+   "P",
+   "PN"
+  ],
+  [
+   "P",
+   "Pns"
+  ],
+  [
+   "P",
+   "PIns"
+  ],
+  [
+   "Pns",
+   "PIns"
+  ],
+  [
+   "Pcost",
+   "PI"
+  ],
+  [
+   "Pcap",
+   "PI"
+  ]
+ ],
+ "arm_tokens": {
+  "P": [
+   "e4m_P_"
+  ],
+  "PI": [
+   "e4m_PI_"
+  ],
+  "Pcost": [
+   "e4m_Pcost_"
+  ],
+  "Pcap": [
+   "e4m_Pcap_"
+  ],
+  "PN": [
+   "e4m_PN_"
+  ],
+  "Pns": [
+   "e4m_Pns_"
+  ],
+  "PIns": [
+   "e4m_PIns_"
+  ]
+ }
+}

@@ -1,0 +1,247 @@
+23:54:27 start e4i_GCg_b12GC0 (cap 12, floor 8192 MB, pid 465485)
+23:54:40 start e4i_GCfixg_b12GC0 (cap 12, floor 8192 MB, pid 465568)
+23:54:51 done e4i_GCg_b12GC0 rc 0
+23:54:54 start e4i_GCinert_b12GC0 (cap 12, floor 8192 MB, pid 465644)
+23:55:04 done e4i_GCfixg_b12GC0 rc 0
+23:55:08 start e4i_GCg_b12GC1 (cap 12, floor 8192 MB, pid 465731)
+23:55:18 done e4i_GCinert_b12GC0 rc 0
+23:55:22 start e4i_GCfixg_b12GC1 (cap 12, floor 8192 MB, pid 465831)
+23:55:32 done e4i_GCg_b12GC1 rc 0
+23:55:36 start e4i_GCinert_b12GC1 (cap 12, floor 8192 MB, pid 465911)
+23:55:46 done e4i_GCfixg_b12GC1 rc 0
+23:55:49 start e4i_GCg_b12GC2 (cap 12, floor 8192 MB, pid 465987)
+23:56:00 done e4i_GCinert_b12GC1 rc 0
+23:56:03 start e4i_GCfixg_b12GC2 (cap 12, floor 8192 MB, pid 466103)
+23:56:14 done e4i_GCg_b12GC2 rc 0
+23:56:17 start e4i_GCinert_b12GC2 (cap 12, floor 8192 MB, pid 466181)
+23:56:27 done e4i_GCfixg_b12GC2 rc 0
+23:56:31 start e4i_GCg_b12GC3 (cap 12, floor 8192 MB, pid 466259)
+23:56:41 done e4i_GCinert_b12GC2 rc 0
+23:56:45 start e4i_GCfixg_b12GC3 (cap 12, floor 8192 MB, pid 466368)
+23:56:55 done e4i_GCg_b12GC3 rc 0
+23:56:58 start e4i_GCinert_b12GC3 (cap 12, floor 8192 MB, pid 466449)
+23:57:08 done e4i_GCfixg_b12GC3 rc 0
+23:57:12 start e4i_GCg_b12GC4 (cap 12, floor 8192 MB, pid 466529)
+23:57:22 done e4i_GCinert_b12GC3 rc 0
+23:57:26 start e4i_GCfixg_b12GC4 (cap 12, floor 8192 MB, pid 466612)
+23:57:36 done e4i_GCg_b12GC4 rc 0
+23:57:40 start e4i_GCinert_b12GC4 (cap 12, floor 8192 MB, pid 466720)
+23:57:50 done e4i_GCfixg_b12GC4 rc 0
+23:57:53 start e4i_GCg_b12GC5 (cap 12, floor 8192 MB, pid 466797)
+23:58:04 done e4i_GCinert_b12GC4 rc 0
+23:58:07 start e4i_GCfixg_b12GC5 (cap 12, floor 8192 MB, pid 466884)
+23:58:17 done e4i_GCg_b12GC5 rc 0
+23:58:21 start e4i_GCinert_b12GC5 (cap 12, floor 8192 MB, pid 466985)
+23:58:31 done e4i_GCfixg_b12GC5 rc 0
+23:58:35 start b5W_b10b00 (cap 12, floor 8192 MB, pid 467073)
+23:58:45 done e4i_GCinert_b12GC5 rc 0
+23:58:49 start b5Wfree_b10b00 (cap 12, floor 8192 MB, pid 467179)
+23:59:03 start b5Wshuf_b10b00 (cap 12, floor 8192 MB, pid 467287)
+23:59:17 start b5None_b10b00 (cap 12, floor 8192 MB, pid 467381)
+23:59:31 start b5Match_b10b00 (cap 12, floor 8192 MB, pid 467463)
+23:59:46 start b5Wmatch_b10b00 (cap 12, floor 8192 MB, pid 467556)
+00:01:04 start b5Wfree_b10b01 (cap 12, floor 8192 MB, pid 467841)
+00:01:51 start b5Wshuf_b10b01 (cap 12, floor 8192 MB, pid 468023)
+00:02:06 start b5Snar_b10b01 (cap 12, floor 8192 MB, pid 468097)
+00:02:24 start b5Match_b10b01 (cap 12, floor 8192 MB, pid 468210)
+00:02:40 start b5Wmatch_b10b01 (cap 12, floor 8192 MB, pid 468310)
+00:04:32 start b5W_b10b02 (cap 12, floor 8192 MB, pid 468627)
+00:06:11 done b5W_b10b00 rc 0
+00:06:11 done b5Wfree_b10b00 rc 0
+00:06:17 start b5Wshuf_b10b02 (cap 12, floor 8192 MB, pid 469001)
+00:06:33 start b5Snar_b10b02 (cap 12, floor 8192 MB, pid 469075)
+00:06:44 done b5Wshuf_b10b00 rc 0
+00:06:50 start b5None_b10b02 (cap 12, floor 8192 MB, pid 469176)
+00:07:44 done b5None_b10b00 rc 0
+00:07:50 start b5Wmatch_b10b02 (cap 12, floor 8192 MB, pid 469395)
+00:09:06 done b5Wmatch_b10b00 rc 0
+00:09:06 done b5Wfree_b10b01 rc 0
+00:09:06 done b5Match_b10b00 rc 0
+00:09:11 start b5W_b10b03 (cap 12, floor 8192 MB, pid 469686)
+00:09:22 done b5Wshuf_b10b01 rc 0
+00:09:27 start b5Wfree_b10b03 (cap 12, floor 8192 MB, pid 469787)
+00:09:43 start b5Snar_b10b03 (cap 12, floor 8192 MB, pid 469861)
+00:09:53 done b5Snar_b10b01 rc 0
+00:09:59 start b5None_b10b03 (cap 12, floor 8192 MB, pid 469963)
+00:11:19 start b5Match_b10b03 (cap 12, floor 8192 MB, pid 470206)
+00:12:36 done b5Wmatch_b10b01 rc 0
+00:12:42 start b5W_b10b04 (cap 12, floor 8192 MB, pid 470499)
+00:13:36 done b5W_b10b02 rc 0
+00:13:36 done b5Match_b10b01 rc 0
+00:13:42 start b5Wfree_b10b04 (cap 12, floor 8192 MB, pid 470711)
+00:13:52 done b5None_b10b02 rc 0
+00:13:58 start b5Wshuf_b10b04 (cap 12, floor 8192 MB, pid 470816)
+00:14:14 start b5None_b10b04 (cap 12, floor 8192 MB, pid 470893)
+00:14:47 done b5Wshuf_b10b02 rc 0
+00:14:53 start b5Match_b10b04 (cap 12, floor 8192 MB, pid 471056)
+00:15:47 done b5Snar_b10b02 rc 0
+00:15:53 start b5Wmatch_b10b04 (cap 12, floor 8192 MB, pid 471269)
+00:17:54 done b5Wmatch_b10b02 rc 0
+00:18:00 start b5Wfree_b10b05 (cap 12, floor 8192 MB, pid 471679)
+00:18:33 done b5Snar_b10b03 rc 0
+00:18:39 start b5Wshuf_b10b05 (cap 12, floor 8192 MB, pid 471848)
+00:18:49 done b5W_b10b03 rc 0
+00:18:49 done b5Wfree_b10b03 rc 0
+00:18:54 start b5Snar_b10b05 (cap 12, floor 8192 MB, pid 471932)
+00:19:11 start b5Match_b10b05 (cap 12, floor 8192 MB, pid 472027)
+00:19:43 done b5None_b10b03 rc 0
+00:19:49 start b5Wmatch_b10b05 (cap 12, floor 8192 MB, pid 472168)
+00:20:44 done b5W_b10b04 rc 0
+00:20:44 done b5Wshuf_b10b04 rc 0
+00:20:49 start b5W_b10b06 (cap 12, floor 8192 MB, pid 472394)
+00:22:09 start b5Wshuf_b10b06 (cap 12, floor 8192 MB, pid 472652)
+00:22:19 done b5Wfree_b10b04 rc 0
+00:22:20 done b5Match_b10b03 rc 0
+00:22:25 start b5Snar_b10b06 (cap 12, floor 8192 MB, pid 472736)
+00:22:41 start b5None_b10b06 (cap 12, floor 8192 MB, pid 472816)
+00:22:52 done b5None_b10b04 rc 0
+00:22:57 start b5Wmatch_b10b06 (cap 12, floor 8192 MB, pid 472924)
+00:26:26 done b5Wfree_b10b05 rc 0
+00:26:26 done b5Match_b10b04 rc 0
+00:26:32 start b5W_b10b07 (cap 12, floor 8192 MB, pid 473613)
+00:26:48 start b5Wfree_b10b07 (cap 12, floor 8192 MB, pid 473689)
+00:26:59 done b5Wmatch_b10b04 rc 0
+00:27:05 start b5Snar_b10b07 (cap 12, floor 8192 MB, pid 473801)
+00:28:00 done b5Wshuf_b10b05 rc 0
+00:28:00 done b5Snar_b10b05 rc 0
+00:28:05 start b5None_b10b07 (cap 12, floor 8192 MB, pid 474018)
+00:28:15 done b5W_b10b06 rc 0
+00:28:21 start b5Match_b10b07 (cap 12, floor 8192 MB, pid 474115)
+00:29:41 start b5W_b10b08 (cap 12, floor 8192 MB, pid 474351)
+00:30:13 done b5Wshuf_b10b06 rc 0
+00:30:19 start b5Wfree_b10b08 (cap 12, floor 8192 MB, pid 474494)
+00:30:30 done b5Match_b10b05 rc 0
+00:30:35 start b5Wshuf_b10b08 (cap 12, floor 8192 MB, pid 474596)
+00:30:46 done b5Snar_b10b06 rc 0
+00:31:23 start b5None_b10b08 (cap 12, floor 8192 MB, pid 474757)
+00:31:34 done b5Wmatch_b10b05 rc 0
+00:31:34 done b5None_b10b06 rc 0
+00:31:39 start b5Match_b10b08 (cap 12, floor 8192 MB, pid 474840)
+00:33:00 start b5Wmatch_b10b08 (cap 12, floor 8192 MB, pid 475077)
+00:34:17 done b5Wmatch_b10b06 rc 0
+00:34:23 start b5Wfree_b10b09 (cap 12, floor 8192 MB, pid 475373)
+00:34:33 done b5W_b10b07 rc 0
+00:34:39 start b5Wshuf_b10b09 (cap 12, floor 8192 MB, pid 475452)
+00:34:50 done b5Wfree_b10b07 rc 0
+00:34:55 start b5Snar_b10b09 (cap 12, floor 8192 MB, pid 475556)
+00:35:06 done b5Snar_b10b07 rc 0
+00:35:12 start b5Match_b10b09 (cap 12, floor 8192 MB, pid 475644)
+00:37:12 done b5None_b10b07 rc 0
+00:37:18 start b5Wmatch_b10b09 (cap 12, floor 8192 MB, pid 476065)
+00:38:35 done b5Wfree_b10b08 rc 0
+00:38:42 start b5W_b10b10 (cap 12, floor 8192 MB, pid 476380)
+00:38:52 done b5W_b10b08 rc 0
+00:38:52 done b5Match_b10b07 rc 0
+00:38:57 start b5Wshuf_b10b10 (cap 12, floor 8192 MB, pid 476479)
+00:39:14 start b5Snar_b10b10 (cap 12, floor 8192 MB, pid 476569)
+00:40:31 done b5Wshuf_b10b08 rc 0
+00:40:38 start b5None_b10b10 (cap 12, floor 8192 MB, pid 476996)
+00:40:48 done b5None_b10b08 rc 0
+00:40:54 start b5Wmatch_b10b10 (cap 12, floor 8192 MB, pid 477103)
+00:42:56 done b5Wfree_b10b09 rc 0
+00:42:56 done b5Wshuf_b10b09 rc 0
+00:43:02 start b5W_b10b11 (cap 12, floor 8192 MB, pid 477967)
+00:43:18 start b5Wfree_b10b11 (cap 12, floor 8192 MB, pid 478073)
+00:43:51 done b5Snar_b10b09 rc 0
+00:43:56 start b5Snar_b10b11 (cap 12, floor 8192 MB, pid 478229)
+00:44:07 done b5Match_b10b08 rc 0
+00:44:13 start b5None_b10b11 (cap 12, floor 8192 MB, pid 478353)
+00:44:46 done b5Wmatch_b10b08 rc 0
+00:45:36 start b5Match_b10b11 (cap 12, floor 8192 MB, pid 478593)
+00:46:31 done b5Match_b10b09 rc 0
+00:46:37 start b5W_b10b12 (cap 12, floor 8192 MB, pid 478849)
+00:46:47 done b5W_b10b10 rc 0
+00:46:54 start b5Wfree_b10b12 (cap 12, floor 8192 MB, pid 478953)
+00:47:52 done b5Snar_b10b10 rc 0
+00:47:58 start b5Wshuf_b10b12 (cap 12, floor 8192 MB, pid 479259)
+00:48:09 done b5Wshuf_b10b10 rc 0
+00:48:15 start b5None_b10b12 (cap 12, floor 8192 MB, pid 479348)
+00:48:25 done b5Wmatch_b10b09 rc 0
+00:49:03 start b5Match_b10b12 (cap 12, floor 8192 MB, pid 479535)
+00:50:42 done b5None_b10b10 rc 0
+00:50:49 start b5Wmatch_b10b12 (cap 12, floor 8192 MB, pid 480032)
+00:50:59 done b5W_b10b11 rc 0
+00:51:06 start b5Wfree_b10b13 (cap 12, floor 8192 MB, pid 480132)
+00:52:01 done b5Wfree_b10b11 rc 0
+00:52:08 start b5Wshuf_b10b13 (cap 12, floor 8192 MB, pid 481078)
+00:52:40 done b5Snar_b10b11 rc 0
+00:52:40 done b5Wmatch_b10b10 rc 0
+00:52:47 start b5Snar_b10b13 (cap 12, floor 8192 MB, pid 482013)
+00:53:04 start b5Match_b10b13 (cap 12, floor 8192 MB, pid 482417)
+00:53:58 done b5None_b10b11 rc 0
+00:54:05 start b5Wmatch_b10b13 (cap 12, floor 8192 MB, pid 483066)
+00:55:22 done b5None_b10b12 rc 0
+00:55:28 start b5W_b10b14 (cap 12, floor 8192 MB, pid 483385)
+00:56:01 done b5W_b10b12 rc 0
+00:56:08 start b5Wshuf_b10b14 (cap 12, floor 8192 MB, pid 483610)
+00:57:24 done b5Match_b10b11 rc 0
+00:57:25 done b5Wshuf_b10b12 rc 0
+00:57:30 start b5Snar_b10b14 (cap 12, floor 8192 MB, pid 483936)
+00:57:41 done b5Wfree_b10b12 rc 0
+00:57:46 start b5None_b10b14 (cap 12, floor 8192 MB, pid 484036)
+00:58:03 start b5Wmatch_b10b14 (cap 12, floor 8192 MB, pid 484116)
+00:59:20 done b5Wfree_b10b13 rc 0
+00:59:26 start b5W_b10b15 (cap 12, floor 8192 MB, pid 484447)
+01:00:43 done b5Match_b10b12 rc 0
+01:00:43 done b5Wshuf_b10b13 rc 0
+01:00:48 start b5Wfree_b10b15 (cap 12, floor 8192 MB, pid 484809)
+01:00:59 done b5Snar_b10b13 rc 0
+01:01:05 start b5Snar_b10b15 (cap 12, floor 8192 MB, pid 484891)
+01:01:15 done b5Wmatch_b10b12 rc 0
+01:01:21 start b5None_b10b15 (cap 12, floor 8192 MB, pid 484991)
+01:01:37 start b5Match_b10b15 (cap 12, floor 8192 MB, pid 485072)
+01:04:00 done b5Wshuf_b10b14 rc 0
+01:04:00 done b5W_b10b14 rc 0
+01:04:06 start b5W_b10b16 (cap 12, floor 8192 MB, pid 485657)
+01:04:16 done b5Match_b10b13 rc 0
+01:04:22 start b5Wfree_b10b16 (cap 12, floor 8192 MB, pid 485758)
+01:04:39 start b5Wshuf_b10b16 (cap 12, floor 8192 MB, pid 485852)
+01:06:40 done b5Wmatch_b10b13 rc 0
+01:06:40 done b5W_b10b15 rc 0
+01:06:45 start b5None_b10b16 (cap 12, floor 8192 MB, pid 486347)
+01:07:02 start b5Match_b10b16 (cap 12, floor 8192 MB, pid 486441)
+01:07:12 done b5Snar_b10b14 rc 0
+01:07:18 start b5Wmatch_b10b16 (cap 12, floor 8192 MB, pid 486536)
+01:07:29 done b5None_b10b14 rc 0
+01:07:35 start b5Wfree_b10b17 (cap 12, floor 8192 MB, pid 486634)
+01:08:29 done b5Wmatch_b10b14 rc 0
+01:08:35 start b5Wshuf_b10b17 (cap 12, floor 8192 MB, pid 486887)
+01:09:08 done b5Wfree_b10b15 rc 0
+01:09:08 done b5Snar_b10b15 rc 0
+01:09:13 start b5Snar_b10b17 (cap 12, floor 8192 MB, pid 487043)
+01:10:34 start b5Match_b10b17 (cap 12, floor 8192 MB, pid 487341)
+01:11:06 done b5None_b10b15 rc 0
+01:11:12 start b5Wmatch_b10b17 (cap 12, floor 8192 MB, pid 487531)
+01:11:45 done b5Wfree_b10b16 rc 0
+01:11:51 start b5W_b10b18 (cap 12, floor 8192 MB, pid 487677)
+01:12:23 done b5W_b10b16 rc 0
+01:12:29 start b5Wshuf_b10b18 (cap 12, floor 8192 MB, pid 487857)
+01:12:40 done b5Match_b10b15 rc 0
+01:12:46 start b5Snar_b10b18 (cap 12, floor 8192 MB, pid 487968)
+01:13:18 done b5Wshuf_b10b16 rc 0
+01:13:24 start b5None_b10b18 (cap 12, floor 8192 MB, pid 488130)
+01:13:34 done b5Wfree_b10b17 rc 0
+01:14:44 start b5Wmatch_b10b18 (cap 12, floor 8192 MB, pid 488407)
+01:14:55 done b5None_b10b16 rc 0
+01:15:01 start b5W_b10b19 (cap 12, floor 8192 MB, pid 488487)
+01:17:02 done b5Wmatch_b10b16 rc 0
+01:17:08 start b5Wfree_b10b19 (cap 12, floor 8192 MB, pid 489016)
+01:17:18 done b5Wshuf_b10b17 rc 0
+01:17:25 start b5Snar_b10b19 (cap 12, floor 8192 MB, pid 489104)
+01:18:19 done b5Snar_b10b17 rc 0
+01:18:25 start b5None_b10b19 (cap 12, floor 8192 MB, pid 489310)
+01:18:36 done b5Match_b10b16 rc 0
+01:18:41 start b5Match_b10b19 (cap 12, floor 8192 MB, pid 489458)
+01:22:35 done b5Wfree_b10b19 rc 0
+01:24:07 done b5Snar_b10b19 rc 0
+01:24:08 done b5Snar_b10b18 rc 0
+01:24:08 done b5Match_b10b17 rc 0
+01:26:20 done b5Match_b10b19 rc 0
+01:26:21 done b5Wmatch_b10b18 rc 0
+01:26:21 done b5Wmatch_b10b17 rc 0
+01:26:21 done b5Wshuf_b10b18 rc 0
+01:26:21 done b5None_b10b19 rc 0
+01:26:21 done b5None_b10b18 rc 0
+01:26:21 done b5W_b10b18 rc 0
+01:26:21 done b5W_b10b19 rc 0
+01:26:21 queue runs/pit_queue_b12_b10b.json finished

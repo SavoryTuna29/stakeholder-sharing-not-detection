@@ -1,0 +1,104 @@
+[
+{
+"out": "b11_GC_s0.05",
+"script": "b11_invasion.py",
+"kind": "cpu",
+"ram": 0.25,
+"hosts": [
+"pit"
+],
+"args": [
+"--env",
+"GC",
+"--s",
+"0.05",
+"--gper",
+"20"
+]
+},
+{
+"out": "b11_GC_s0.2",
+"script": "b11_invasion.py",
+"kind": "cpu",
+"ram": 0.25,
+"hosts": [
+"pit"
+],
+"args": [
+"--env",
+"GC",
+"--s",
+"0.2",
+"--gper",
+"20"
+]
+},
+{
+"out": "b11_GC_s0.5",
+"script": "b11_invasion.py",
+"kind": "cpu",
+"ram": 0.25,
+"hosts": [
+"pit"
+],
+"args": [
+"--env",
+"GC",
+"--s",
+"0.5",
+"--gper",
+"20"
+]
+},
+{
+"out": "b11_RG_s0.05",
+"script": "b11_invasion.py",
+"kind": "cpu",
+"ram": 0.25,
+"hosts": [
+"pit"
+],
+"args": [
+"--env",
+"RG",
+"--s",
+"0.05",
+"--gper",
+"20"
+]
+},
+{
+"out": "b11_RG_s0.2",
+"script": "b11_invasion.py",
+"kind": "cpu",
+"ram": 0.25,
+"hosts": [
+"pit"
+],
+"args": [
+"--env",
+"RG",
+"--s",
+"0.2",
+"--gper",
+"20"
+]
+},
+{
+"out": "b11_RG_s0.5",
+"script": "b11_invasion.py",
+"kind": "cpu",
+"ram": 0.25,
+"hosts": [
+"pit"
+],
+"args": [
+"--env",
+"RG",
+"--s",
+"0.5",
+"--gper",
+"20"
+]
+}
+]
