@@ -1,9 +1,0 @@
-21:35:40 start e3d_P_b3s0 (cap 3, pid 431294)
-21:36:13 start e3d_PC_b3s0 (cap 3, pid 431422)
-21:36:43 done e3d_P_b3s0 rc 0
-21:36:46 start e3d_PN_b3s0 (cap 3, pid 431661)
-21:37:16 done e3d_PC_b3s0 rc 0
-21:37:19 start e3d_PI_b3s0 (cap 3, pid 431879)
-21:38:04 done e3d_PN_b3s0 rc 0
-21:38:15 done e3d_PI_b3s0 rc 0
-21:38:15 queue runs/b8_queue.json finished

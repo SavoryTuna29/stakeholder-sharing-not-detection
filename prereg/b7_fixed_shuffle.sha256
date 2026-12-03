@@ -1,7 +1,0 @@
-c7f5e58899a7cef4d0382efb8573e6743e90139efeb6dc5e7a0fa63e1676c04b  designs/b7_fixed_shuffle.md
-79dc8f0789391a65fd79393be02e4cffce19cafe5c486a236c5ae0f57450d148  b7_score.py
-10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a  readout_guard.py
-23ada10731f7d2da391b4accb2067ad67be317bab74958b24973b8531046dc2a  e4h_sim.py
-4c7627c530fbde24a58eaf44fde2ff637f3f0409415fa4222236c8be367f9ac6  test_e4h.py
-6cc7bd1537887da51393f1806daea28edae70e0a90c872d0507099b387b640ff  runs/b7_queue.json
-# code commit 8233d84; frozen by the commit that adds this file, before any b7 run (date at hashing: 21:05:37)

@@ -1,7 +1,0 @@
-19:11:21 start e4g_G0_b4cal (cap 3, pid 404387)
-19:11:54 start e4g_GC_b4cal (cap 3, pid 404467)
-19:12:24 done e4g_G0_b4cal rc 0
-19:12:27 start e4g_GCC_b4cal (cap 3, pid 404540)
-19:12:57 done e4g_GC_b4cal rc 0
-19:13:19 done e4g_GCC_b4cal rc 0
-19:13:19 queue runs/b4_pilot_queue.json finished
